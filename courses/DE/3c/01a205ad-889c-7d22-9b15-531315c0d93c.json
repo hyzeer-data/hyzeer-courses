@@ -1,0 +1,93 @@
+{
+  "id": "01a205ad-889c-7d22-9b15-531315c0d93c",
+  "url": "https://hyzeer.com/courses/01a205ad-889c-7d22-9b15-531315c0d93c",
+  "name": "Disc Golf Altenholz",
+  "countryCode": "DE",
+  "locality": "Altenholz",
+  "location": {
+    "lat": 54.383619,
+    "lng": 10.130735
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T23:53:08Z",
+  "metadata": {
+    "website": "https://gemeinschaftsschule-altenholz.de/index.php/start/aktuelles/235-disc-golf-jetzt-auch-bei-uns-altenholz-stift"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

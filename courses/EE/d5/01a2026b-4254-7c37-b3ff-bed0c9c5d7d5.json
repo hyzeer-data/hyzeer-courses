@@ -1,0 +1,81 @@
+{
+  "id": "01a2026b-4254-7c37-b3ff-bed0c9c5d7d5",
+  "url": "https://hyzeer.com/courses/01a2026b-4254-7c37-b3ff-bed0c9c5d7d5",
+  "name": "Ilmatsalu discgolfipark",
+  "countryCode": "EE",
+  "locality": "Ilmatsalu",
+  "location": {
+    "lat": 58.390915,
+    "lng": 26.554744
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T08:41:53Z",
+  "metadata": {
+    "website": "https://tntk.tartu.ee/en/ilmatsalu-noortekeskus/"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 2
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

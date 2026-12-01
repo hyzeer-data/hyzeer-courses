@@ -1,0 +1,81 @@
+{
+  "id": "01a2027b-424a-77e5-866a-44151844f0fe",
+  "url": "https://hyzeer.com/courses/01a2027b-424a-77e5-866a-44151844f0fe",
+  "name": "Viirilän frisbeegolfrata",
+  "countryCode": "FI",
+  "locality": "Sipoo",
+  "location": {
+    "lat": 60.320262,
+    "lng": 25.14178
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T08:59:22Z",
+  "metadata": {
+    "website": "https://www.sipoonmyyrat.fi/frisbeegolf.html"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

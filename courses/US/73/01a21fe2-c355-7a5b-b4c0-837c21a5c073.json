@@ -1,0 +1,145 @@
+{
+  "id": "01a21fe2-c355-7a5b-b4c0-837c21a5c073",
+  "url": "https://hyzeer.com/courses/01a21fe2-c355-7a5b-b4c0-837c21a5c073",
+  "name": "Chippewa Creek Disc Golf Course",
+  "countryCode": "US",
+  "locality": "Eldon, Iowa",
+  "location": {
+    "lat": 40.920972,
+    "lng": -92.214025
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-28T02:01:24Z",
+  "metadata": {
+    "dogs_allowed": true,
+    "drinking_water": false,
+    "free_to_play": true,
+    "toilet": false,
+    "website": "https://www.cityofeldon.org/?p=3167"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

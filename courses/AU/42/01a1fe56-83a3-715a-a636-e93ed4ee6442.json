@@ -1,0 +1,120 @@
+{
+  "id": "01a1fe56-83a3-715a-a636-e93ed4ee6442",
+  "url": "https://hyzeer.com/courses/01a1fe56-83a3-715a-a636-e93ed4ee6442",
+  "name": "Caulfield Racecourse",
+  "countryCode": "AU",
+  "locality": "Caulfield East",
+  "location": {
+    "lat": -37.880499,
+    "lng": 145.039351
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-21T13:40:45Z",
+  "metadata": {
+    "drinking_water": true,
+    "parking": true,
+    "toilet": true,
+    "website": "https://mdgc.pages.dev/courses/caulfield-racecourse"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "7",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "8",
+      "basket": "4",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

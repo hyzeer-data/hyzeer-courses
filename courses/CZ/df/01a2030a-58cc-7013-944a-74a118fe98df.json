@@ -1,0 +1,224 @@
+{
+  "id": "01a2030a-58cc-7013-944a-74a118fe98df",
+  "url": "https://hyzeer.com/courses/01a2030a-58cc-7013-944a-74a118fe98df",
+  "name": "DiscGolfPark Laguna",
+  "countryCode": "CZ",
+  "locality": "Přerov",
+  "location": {
+    "lat": 49.459888,
+    "lng": 17.467553
+  },
+  "status": "active",
+  "version": 2,
+  "lastChangedAt": "2026-11-22T13:49:42Z",
+  "metadata": {
+    "free_to_play": true,
+    "parking": true,
+    "website": "https://www.discgolfpark.com/course/discgolfpark-laguna/"
+  },
+  "tees": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 49.459847,
+        "lng": 17.467473
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 49.459387,
+        "lng": 17.467693
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 49.459596,
+        "lng": 17.469007
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 49.459683,
+        "lng": 17.471336
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 49.460022,
+        "lng": 17.472087
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 49.461448,
+        "lng": 17.469361
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 49.46158,
+        "lng": 17.469426
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 49.461985,
+        "lng": 17.469147
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 49.460524,
+        "lng": 17.467296
+      }
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 49.459537,
+        "lng": 17.46757
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 49.459073,
+        "lng": 17.467929
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 49.459478,
+        "lng": 17.4703
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 49.459868,
+        "lng": 17.47184
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 49.46052,
+        "lng": 17.471877
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 49.461535,
+        "lng": 17.470027
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 49.462051,
+        "lng": 17.469378
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 49.461625,
+        "lng": 17.4686
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 49.460241,
+        "lng": 17.466985
+      }
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3,
+      "distanceM": 35
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3,
+      "distanceM": 39
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3,
+      "distanceM": 94
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3,
+      "distanceM": 42
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3,
+      "distanceM": 57
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3,
+      "distanceM": 49
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3,
+      "distanceM": 52
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3,
+      "distanceM": 56
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3,
+      "distanceM": 39
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

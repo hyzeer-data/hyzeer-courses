@@ -1,0 +1,167 @@
+{
+  "id": "01a1fb7d-3b81-76ce-a17c-603a6e32ac3d",
+  "url": "https://hyzeer.com/courses/01a1fb7d-3b81-76ce-a17c-603a6e32ac3d",
+  "name": "Krpanov disk golf - DiscGolfPark",
+  "countryCode": "SI",
+  "locality": "Domžale",
+  "location": {
+    "lat": 46.132787,
+    "lng": 14.603246
+  },
+  "status": "active",
+  "version": 3,
+  "lastChangedAt": "2026-11-29T23:44:47Z",
+  "metadata": {
+    "free_to_play": true,
+    "toilet": true,
+    "website": "https://www.zavod-sport-domzale.si/"
+  },
+  "tees": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 46.132836,
+        "lng": 14.603495
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 46.132464,
+        "lng": 14.604591
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 46.131519,
+        "lng": 14.604686
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 46.131939,
+        "lng": 14.603864
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 46.132343,
+        "lng": 14.603421
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 46.1325,
+        "lng": 14.60278
+      }
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 46.132613,
+        "lng": 14.603988
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 46.132119,
+        "lng": 14.604599
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 46.131983,
+        "lng": 14.604392
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 46.132264,
+        "lng": 14.603597
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 46.131717,
+        "lng": 14.603696
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 46.132888,
+        "lng": 14.602622
+      }
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3,
+      "distanceM": 45
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3,
+      "distanceM": 38
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3,
+      "distanceM": 56
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3,
+      "distanceM": 42
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3,
+      "distanceM": 73,
+      "line": [
+        [
+          14.603605,
+          46.132019
+        ]
+      ]
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3,
+      "distanceM": 45
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

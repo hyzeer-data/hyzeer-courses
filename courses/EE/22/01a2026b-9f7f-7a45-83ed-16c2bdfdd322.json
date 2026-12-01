@@ -1,0 +1,106 @@
+{
+  "id": "01a2026b-9f7f-7a45-83ed-16c2bdfdd322",
+  "url": "https://hyzeer.com/courses/01a2026b-9f7f-7a45-83ed-16c2bdfdd322",
+  "name": "Audru Kooli discgolfipark",
+  "countryCode": "EE",
+  "locality": "Audru",
+  "location": {
+    "lat": 58.421259,
+    "lng": 24.313936
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T08:42:17Z",
+  "metadata": {
+    "parking": true,
+    "website": "http://www.audru.edu.ee"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

@@ -1,0 +1,67 @@
+{
+  "id": "01a1fec5-8c13-744e-b2dd-d18ca5bd7e0e",
+  "url": "https://hyzeer.com/courses/01a1fec5-8c13-744e-b2dd-d18ca5bd7e0e",
+  "name": "Eastview Park",
+  "countryCode": "CA",
+  "locality": "Coaldale",
+  "location": {
+    "lat": 49.729557,
+    "lng": -112.603496
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-21T15:42:01Z",
+  "metadata": {},
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

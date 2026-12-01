@@ -1,0 +1,82 @@
+{
+  "id": "01a21803-403a-754e-af45-710a9f3b87e3",
+  "url": "https://hyzeer.com/courses/01a21803-403a-754e-af45-710a9f3b87e3",
+  "name": "Empo frisbeegolfrata by Prodigy Disc",
+  "countryCode": "FI",
+  "locality": "Kaarina",
+  "location": {
+    "lat": 60.3913,
+    "lng": 22.3869
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-26T13:19:55Z",
+  "metadata": {
+    "free_to_play": true,
+    "parking": true
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

@@ -1,0 +1,96 @@
+{
+  "id": "01a200ce-1cd2-7173-a60f-55928276937c",
+  "url": "https://hyzeer.com/courses/01a200ce-1cd2-7173-a60f-55928276937c",
+  "name": "DiscGolfové hřiště Moravská Třebová",
+  "countryCode": "CZ",
+  "locality": "Moravská Třebová",
+  "location": {
+    "lat": 49.76139,
+    "lng": 16.646902
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T01:10:37Z",
+  "metadata": {
+    "website": "https://tsmt.cz/index.php?option=com_sppagebuilder&view=page&id=76&Itemid=261&lang=cs"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "3",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

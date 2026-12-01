@@ -1,0 +1,106 @@
+{
+  "id": "01a20ac2-fb3b-7b15-becd-047c6ddc2d27",
+  "url": "https://hyzeer.com/courses/01a20ac2-fb3b-7b15-becd-047c6ddc2d27",
+  "name": "Auburn Bay Park Disc Golf",
+  "countryCode": "CA",
+  "locality": "Calgary",
+  "location": {
+    "lat": 50.885629,
+    "lng": -113.95933
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-23T23:34:40Z",
+  "metadata": {
+    "free_to_play": false,
+    "website": "https://auburnbayra.ca/disc-golf-rules-info/"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

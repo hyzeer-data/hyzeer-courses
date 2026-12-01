@@ -1,0 +1,94 @@
+{
+  "id": "01a217e9-6e01-7cf1-972d-3654db8a79df",
+  "url": "https://hyzeer.com/courses/01a217e9-6e01-7cf1-972d-3654db8a79df",
+  "name": "Lempyyn frisbeegolfrata",
+  "countryCode": "FI",
+  "locality": "Suonenjoki",
+  "location": {
+    "lat": 62.6485,
+    "lng": 27.3672
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-26T12:51:43Z",
+  "metadata": {
+    "free_to_play": true,
+    "parking": true
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

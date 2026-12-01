@@ -1,0 +1,69 @@
+{
+  "id": "01a200ce-ceaa-7b44-b3da-6f009cb0b44d",
+  "url": "https://hyzeer.com/courses/01a200ce-ceaa-7b44-b3da-6f009cb0b44d",
+  "name": "DiscGolfPark Příbor",
+  "countryCode": "CZ",
+  "locality": "Příbor",
+  "location": {
+    "lat": 49.643266,
+    "lng": 18.143214
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T01:11:23Z",
+  "metadata": {
+    "website": "https://discgolfpark.cz/hriste/discgolfpark-pribor"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

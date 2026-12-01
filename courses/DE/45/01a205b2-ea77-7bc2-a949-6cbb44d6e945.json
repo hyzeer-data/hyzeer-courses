@@ -1,0 +1,93 @@
+{
+  "id": "01a205b2-ea77-7bc2-a949-6cbb44d6e945",
+  "url": "https://hyzeer.com/courses/01a205b2-ea77-7bc2-a949-6cbb44d6e945",
+  "name": "Büchen Pötrauer Höhe",
+  "countryCode": "DE",
+  "locality": "Büchen",
+  "location": {
+    "lat": 53.475522,
+    "lng": 10.59806
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T23:59:01Z",
+  "metadata": {
+    "website": "https://www.buechen.de/freizeit/disc-golf"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

@@ -1,0 +1,93 @@
+{
+  "id": "01a21813-8ca5-775c-99a1-ae2796ffe28e",
+  "url": "https://hyzeer.com/courses/01a21813-8ca5-775c-99a1-ae2796ffe28e",
+  "name": "NORA-frisbeegolf",
+  "countryCode": "FI",
+  "locality": "Haapavesi",
+  "location": {
+    "lat": 64.1425,
+    "lng": 25.4201
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-26T13:37:44Z",
+  "metadata": {
+    "free_to_play": true
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 5
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

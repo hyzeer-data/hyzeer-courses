@@ -1,0 +1,106 @@
+{
+  "id": "01a200d0-81a7-738d-ab2a-42ea36c0d878",
+  "url": "https://hyzeer.com/courses/01a200d0-81a7-738d-ab2a-42ea36c0d878",
+  "name": "TSV Dewangen DiscGolf Park",
+  "countryCode": "DE",
+  "locality": "Aalen-Dewangen",
+  "location": {
+    "lat": 48.883057,
+    "lng": 10.015303
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T01:13:14Z",
+  "metadata": {
+    "free_to_play": true,
+    "website": "https://tsv-dewangen.de/discgolf/"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

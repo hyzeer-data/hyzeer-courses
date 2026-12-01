@@ -1,0 +1,142 @@
+{
+  "id": "01a20017-8f66-743b-83a1-64109867b2de",
+  "url": "https://hyzeer.com/courses/01a20017-8f66-743b-83a1-64109867b2de",
+  "name": "Hervanta",
+  "countryCode": "FI",
+  "locality": "Tampere",
+  "location": {
+    "lat": 61.4436,
+    "lng": 23.8654
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-21T21:51:13Z",
+  "metadata": {
+    "free_to_play": true,
+    "website": "https://www.tampere.fi/en/sports-and-exercise/sports-and-exercise-facilities/disc-golf-courses"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 4
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

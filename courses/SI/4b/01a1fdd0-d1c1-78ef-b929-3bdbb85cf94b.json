@@ -1,0 +1,240 @@
+{
+  "id": "01a1fdd0-d1c1-78ef-b929-3bdbb85cf94b",
+  "url": "https://hyzeer.com/courses/01a1fdd0-d1c1-78ef-b929-3bdbb85cf94b",
+  "name": "DiscGolfPark Vogel",
+  "countryCode": "SI",
+  "locality": "Bohinj",
+  "location": {
+    "lat": 46.263153,
+    "lng": 13.83897
+  },
+  "status": "active",
+  "version": 4,
+  "lastChangedAt": "2026-12-01T16:40:20Z",
+  "metadata": {
+    "website": "https://vogel.si/en/disc-golf-vogel/"
+  },
+  "tees": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 46.262198,
+        "lng": 13.837921
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 46.260945,
+        "lng": 13.838066
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 46.260233,
+        "lng": 13.839202
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 46.259861,
+        "lng": 13.838911
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 46.259208,
+        "lng": 13.839709
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 46.258514,
+        "lng": 13.840519
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 46.25897,
+        "lng": 13.841046
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 46.259811,
+        "lng": 13.840619
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 46.259878,
+        "lng": 13.8395
+      }
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 46.262023,
+        "lng": 13.837629
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 46.260592,
+        "lng": 13.838713
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 46.259824,
+        "lng": 13.839249
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 46.259439,
+        "lng": 13.839299
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 46.259007,
+        "lng": 13.840385
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 46.258673,
+        "lng": 13.841351
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 46.259708,
+        "lng": 13.84065
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 46.260126,
+        "lng": 13.839995
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 46.260962,
+        "lng": 13.84056
+      }
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3,
+      "distanceM": 30
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3,
+      "distanceM": 63
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3,
+      "distanceM": 46,
+      "line": [
+        [
+          13.839175,
+          46.259994
+        ]
+      ]
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3,
+      "distanceM": 56
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3,
+      "distanceM": 57
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3,
+      "distanceM": 66,
+      "line": [
+        [
+          13.840944,
+          46.258635
+        ]
+      ]
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3,
+      "distanceM": 88,
+      "line": [
+        [
+          13.840518,
+          46.259438
+        ]
+      ]
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3,
+      "distanceM": 59
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 4,
+      "distanceM": 146
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

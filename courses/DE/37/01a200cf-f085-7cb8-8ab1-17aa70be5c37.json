@@ -1,0 +1,82 @@
+{
+  "id": "01a200cf-f085-7cb8-8ab1-17aa70be5c37",
+  "url": "https://hyzeer.com/courses/01a200cf-f085-7cb8-8ab1-17aa70be5c37",
+  "name": "DiscGolf School Dülmen",
+  "countryCode": "DE",
+  "locality": "Dülmen",
+  "location": {
+    "lat": 51.84312,
+    "lng": 7.275012
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T01:12:37Z",
+  "metadata": {
+    "free_to_play": true,
+    "website": "http://www.ake.duelmen.org/"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

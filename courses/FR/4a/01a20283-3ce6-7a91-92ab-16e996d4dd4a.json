@@ -1,0 +1,106 @@
+{
+  "id": "01a20283-3ce6-7a91-92ab-16e996d4dd4a",
+  "url": "https://hyzeer.com/courses/01a20283-3ce6-7a91-92ab-16e996d4dd4a",
+  "name": "DGS Parcours d'Ascros",
+  "countryCode": "FR",
+  "locality": "Ascros",
+  "location": {
+    "lat": 43.921886,
+    "lng": 7.012853
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T09:08:04Z",
+  "metadata": {
+    "parking": true,
+    "website": "http://www.discgolfsolution.fr/ascros"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

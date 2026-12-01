@@ -1,0 +1,479 @@
+{
+  "id": "01a1fdc9-3efc-726b-9ca6-ee2522ec1236",
+  "url": "https://hyzeer.com/courses/01a1fdc9-3efc-726b-9ca6-ee2522ec1236",
+  "name": "Disk golf igrišče Stožice",
+  "countryCode": "SI",
+  "location": {
+    "lat": 46.086739,
+    "lng": 14.53136
+  },
+  "status": "active",
+  "version": 4,
+  "lastChangedAt": "2026-12-01T17:37:07Z",
+  "metadata": {
+    "dogs_allowed": true,
+    "drinking_water": false,
+    "free_to_play": true,
+    "parking": true,
+    "toilet": false,
+    "website": "https://dgkl.si/igrisce/"
+  },
+  "tees": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 46.086783,
+        "lng": 14.531459
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 46.08688,
+        "lng": 14.530701
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 46.086993,
+        "lng": 14.529778
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 46.087302,
+        "lng": 14.528922
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 46.086853,
+        "lng": 14.528324
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 46.086498,
+        "lng": 14.529494
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 46.086088,
+        "lng": 14.530084
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 46.085435,
+        "lng": 14.529588
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 46.084756,
+        "lng": 14.529424
+      }
+    },
+    {
+      "name": "10",
+      "location": {
+        "lat": 46.08572,
+        "lng": 14.530692
+      }
+    },
+    {
+      "name": "11",
+      "location": {
+        "lat": 46.086468,
+        "lng": 14.530545
+      }
+    },
+    {
+      "name": "12",
+      "location": {
+        "lat": 46.086975,
+        "lng": 14.530389
+      }
+    },
+    {
+      "name": "13",
+      "location": {
+        "lat": 46.087211,
+        "lng": 14.529298
+      }
+    },
+    {
+      "name": "14",
+      "location": {
+        "lat": 46.087283,
+        "lng": 14.527281
+      }
+    },
+    {
+      "name": "15",
+      "location": {
+        "lat": 46.086595,
+        "lng": 14.529078
+      }
+    },
+    {
+      "name": "16",
+      "location": {
+        "lat": 46.086446,
+        "lng": 14.52951
+      }
+    },
+    {
+      "name": "17",
+      "location": {
+        "lat": 46.085616,
+        "lng": 14.529762
+      }
+    },
+    {
+      "name": "18",
+      "location": {
+        "lat": 46.084678,
+        "lng": 14.529687
+      }
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 46.086632,
+        "lng": 14.530702
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 46.086904,
+        "lng": 14.529792
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 46.087028,
+        "lng": 14.529009
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 46.087231,
+        "lng": 14.527853
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 46.086645,
+        "lng": 14.529419
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 46.086355,
+        "lng": 14.53028
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 46.0856,
+        "lng": 14.529558
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 46.084922,
+        "lng": 14.528968
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 46.085925,
+        "lng": 14.530577
+      }
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "name": "Hole 1",
+      "par": 3,
+      "distanceM": 61
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "name": "Hole 2",
+      "par": 3,
+      "distanceM": 70,
+      "line": [
+        [
+          14.530236,
+          46.086811
+        ]
+      ]
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "name": "Hole3",
+      "par": 3,
+      "distanceM": 59
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "name": "Hole 4",
+      "par": 3,
+      "distanceM": 83
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3,
+      "distanceM": 88
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3,
+      "distanceM": 63
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3,
+      "distanceM": 68
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3,
+      "distanceM": 74
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3,
+      "distanceM": 158
+    },
+    {
+      "tee": "10",
+      "basket": "1",
+      "par": 3,
+      "distanceM": 101
+    },
+    {
+      "tee": "11",
+      "basket": "2",
+      "par": 3,
+      "distanceM": 76,
+      "line": [
+        [
+          14.530334,
+          46.086636
+        ],
+        [
+          14.530138,
+          46.086751
+        ]
+      ]
+    },
+    {
+      "tee": "12",
+      "basket": "3",
+      "par": 3,
+      "distanceM": 107
+    },
+    {
+      "tee": "13",
+      "basket": "4",
+      "par": 3,
+      "distanceM": 111
+    },
+    {
+      "tee": "14",
+      "basket": "5",
+      "par": 3,
+      "distanceM": 179
+    },
+    {
+      "tee": "15",
+      "basket": "6",
+      "par": 3,
+      "distanceM": 96
+    },
+    {
+      "tee": "16",
+      "basket": "7",
+      "par": 3,
+      "distanceM": 94
+    },
+    {
+      "tee": "17",
+      "basket": "8",
+      "par": 3,
+      "distanceM": 99
+    },
+    {
+      "tee": "18",
+      "basket": "9",
+      "par": 3,
+      "distanceM": 155
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "mandos": [
+    {
+      "holes": [
+        2
+      ],
+      "location": {
+        "lat": 46.086845,
+        "lng": 14.530358
+      },
+      "pass": "left",
+      "bearingDeg": 87,
+      "dropZone": {
+        "lat": 46.086789,
+        "lng": 14.53036
+      }
+    },
+    {
+      "holes": [
+        16
+      ],
+      "location": {
+        "lat": 46.086066,
+        "lng": 14.529572
+      },
+      "pass": "right",
+      "bearingDeg": 349,
+      "dropZone": {
+        "lat": 46.086113,
+        "lng": 14.529706
+      }
+    },
+    {
+      "holes": [
+        16
+      ],
+      "location": {
+        "lat": 46.086078,
+        "lng": 14.529491
+      },
+      "pass": "left",
+      "bearingDeg": 6,
+      "dropZone": {
+        "lat": 46.086113,
+        "lng": 14.529706
+      }
+    }
+  ],
+  "obAreas": [
+    {
+      "mode": "inbounds",
+      "allHoles": true,
+      "area": [
+        [
+          [
+            14.531559,
+            46.086861
+          ],
+          [
+            14.530958,
+            46.085934
+          ],
+          [
+            14.529927,
+            46.084494
+          ],
+          [
+            14.528767,
+            46.084913
+          ],
+          [
+            14.529006,
+            46.085617
+          ],
+          [
+            14.529309,
+            46.086421
+          ],
+          [
+            14.529006,
+            46.086541
+          ],
+          [
+            14.527236,
+            46.087017
+          ],
+          [
+            14.527236,
+            46.087553
+          ],
+          [
+            14.528158,
+            46.087411
+          ],
+          [
+            14.529124,
+            46.087311
+          ],
+          [
+            14.530669,
+            46.087036
+          ],
+          [
+            14.531559,
+            46.086861
+          ]
+        ]
+      ]
+    }
+  ]
+}

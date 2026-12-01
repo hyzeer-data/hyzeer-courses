@@ -1,0 +1,83 @@
+{
+  "id": "01a217e8-6e87-7431-aa4b-b98cc49811ab",
+  "url": "https://hyzeer.com/courses/01a217e8-6e87-7431-aa4b-b98cc49811ab",
+  "name": "Kerkkoo frisbeegolf",
+  "countryCode": "FI",
+  "locality": "Porvoo",
+  "location": {
+    "lat": 60.4572,
+    "lng": 25.6362
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-26T12:50:38Z",
+  "metadata": {
+    "free_to_play": true,
+    "parking": true,
+    "toilet": true
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

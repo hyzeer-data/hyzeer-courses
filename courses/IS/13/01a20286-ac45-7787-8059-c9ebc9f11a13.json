@@ -1,0 +1,106 @@
+{
+  "id": "01a20286-ac45-7787-8059-c9ebc9f11a13",
+  "url": "https://hyzeer.com/courses/01a20286-ac45-7787-8059-c9ebc9f11a13",
+  "name": "Frisbí golfvöllur",
+  "countryCode": "IS",
+  "locality": "Vík í Mýrdal",
+  "location": {
+    "lat": 63.421797,
+    "lng": -19.010009
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T09:11:50Z",
+  "metadata": {
+    "free_to_play": true,
+    "website": "https://www.vik.is/is/mannlif/utivist-og-hreyfing/frisbi-golfvollur"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

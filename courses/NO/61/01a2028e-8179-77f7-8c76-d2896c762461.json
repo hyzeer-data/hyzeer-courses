@@ -1,0 +1,106 @@
+{
+  "id": "01a2028e-8179-77f7-8c76-d2896c762461",
+  "url": "https://hyzeer.com/courses/01a2028e-8179-77f7-8c76-d2896c762461",
+  "name": "Grønsand Gjestegård",
+  "countryCode": "NO",
+  "locality": "Sætre",
+  "location": {
+    "lat": 59.653458,
+    "lng": 10.586527
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T09:20:23Z",
+  "metadata": {
+    "parking": true,
+    "website": "https://www.gronsand.no/tennis-og-golfbooking"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

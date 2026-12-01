@@ -1,0 +1,224 @@
+{
+  "id": "01a1febb-533a-790c-bac8-d82e01e133b3",
+  "url": "https://hyzeer.com/courses/01a1febb-533a-790c-bac8-d82e01e133b3",
+  "name": "Knox Mountain Disc Golf Course",
+  "countryCode": "CA",
+  "locality": "Kelowna",
+  "location": {
+    "lat": 49.904614,
+    "lng": -119.492961
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-21T15:30:51Z",
+  "metadata": {
+    "free_to_play": true,
+    "parking": true,
+    "toilet": true
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    },
+    {
+      "name": "10"
+    },
+    {
+      "name": "11"
+    },
+    {
+      "name": "12"
+    },
+    {
+      "name": "13"
+    },
+    {
+      "name": "14"
+    },
+    {
+      "name": "15"
+    },
+    {
+      "name": "16"
+    },
+    {
+      "name": "17"
+    },
+    {
+      "name": "18"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3
+    },
+    {
+      "tee": "10",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "11",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "12",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "13",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "14",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "15",
+      "basket": "6",
+      "par": 3
+    },
+    {
+      "tee": "16",
+      "basket": "7",
+      "par": 3
+    },
+    {
+      "tee": "17",
+      "basket": "8",
+      "par": 3
+    },
+    {
+      "tee": "18",
+      "basket": "9",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

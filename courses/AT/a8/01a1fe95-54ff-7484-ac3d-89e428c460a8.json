@@ -1,0 +1,106 @@
+{
+  "id": "01a1fe95-54ff-7484-ac3d-89e428c460a8",
+  "url": "https://hyzeer.com/courses/01a1fe95-54ff-7484-ac3d-89e428c460a8",
+  "name": "Judendorf-Straßengel",
+  "countryCode": "AT",
+  "locality": "Judendorf-Straßengel (Gratwein-Straßengel)",
+  "location": {
+    "lat": 47.114325,
+    "lng": 15.337799
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-21T14:49:21Z",
+  "metadata": {
+    "free_to_play": true,
+    "website": "https://www.discgolfgraz.at/parcours/judendorf-strassengel/"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

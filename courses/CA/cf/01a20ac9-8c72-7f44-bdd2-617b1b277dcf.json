@@ -1,0 +1,154 @@
+{
+  "id": "01a20ac9-8c72-7f44-bdd2-617b1b277dcf",
+  "url": "https://hyzeer.com/courses/01a20ac9-8c72-7f44-bdd2-617b1b277dcf",
+  "name": "Parcours de disc golf – Ski Saint-Raymond",
+  "countryCode": "CA",
+  "locality": "Saint-Raymond",
+  "location": {
+    "lat": 46.914867,
+    "lng": -71.8124
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-23T23:41:50Z",
+  "metadata": {
+    "free_to_play": true,
+    "website": "https://villesaintraymond.com/activites-loisirs-et-culture/installations-sportives-et-recreatives/parcours-de-disc-golf"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    },
+    {
+      "name": "10"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    },
+    {
+      "name": "10"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3
+    },
+    {
+      "tee": "10",
+      "basket": "10",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

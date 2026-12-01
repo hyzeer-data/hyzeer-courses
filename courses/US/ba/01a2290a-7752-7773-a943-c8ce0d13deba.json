@@ -1,0 +1,414 @@
+{
+  "id": "01a2290a-7752-7773-a943-c8ce0d13deba",
+  "url": "https://hyzeer.com/courses/01a2290a-7752-7773-a943-c8ce0d13deba",
+  "name": "Oak Ridge Park Disc Golf Course",
+  "countryCode": "US",
+  "locality": "Clark",
+  "location": {
+    "lat": 40.604831,
+    "lng": -74.347412
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-29T20:41:21Z",
+  "metadata": {
+    "free_to_play": true,
+    "parking": true,
+    "toilet": true,
+    "website": "https://ucnj.org/parks-recreation/disc-golf/"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    },
+    {
+      "name": "10"
+    },
+    {
+      "name": "11"
+    },
+    {
+      "name": "12"
+    },
+    {
+      "name": "13"
+    },
+    {
+      "name": "14"
+    },
+    {
+      "name": "15"
+    },
+    {
+      "name": "16"
+    },
+    {
+      "name": "17"
+    },
+    {
+      "name": "18"
+    },
+    {
+      "name": "19"
+    },
+    {
+      "name": "20"
+    },
+    {
+      "name": "21"
+    },
+    {
+      "name": "22"
+    },
+    {
+      "name": "23"
+    },
+    {
+      "name": "24"
+    },
+    {
+      "name": "25"
+    },
+    {
+      "name": "26"
+    },
+    {
+      "name": "27"
+    },
+    {
+      "name": "28"
+    },
+    {
+      "name": "29"
+    },
+    {
+      "name": "30"
+    },
+    {
+      "name": "31"
+    },
+    {
+      "name": "32"
+    },
+    {
+      "name": "33"
+    },
+    {
+      "name": "34"
+    },
+    {
+      "name": "35"
+    },
+    {
+      "name": "36"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    },
+    {
+      "name": "10"
+    },
+    {
+      "name": "11"
+    },
+    {
+      "name": "12"
+    },
+    {
+      "name": "13"
+    },
+    {
+      "name": "14"
+    },
+    {
+      "name": "15"
+    },
+    {
+      "name": "16"
+    },
+    {
+      "name": "17"
+    },
+    {
+      "name": "18"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3
+    },
+    {
+      "tee": "10",
+      "basket": "10",
+      "par": 3
+    },
+    {
+      "tee": "11",
+      "basket": "11",
+      "par": 3
+    },
+    {
+      "tee": "12",
+      "basket": "12",
+      "par": 3
+    },
+    {
+      "tee": "13",
+      "basket": "13",
+      "par": 3
+    },
+    {
+      "tee": "14",
+      "basket": "14",
+      "par": 3
+    },
+    {
+      "tee": "15",
+      "basket": "15",
+      "par": 3
+    },
+    {
+      "tee": "16",
+      "basket": "16",
+      "par": 3
+    },
+    {
+      "tee": "17",
+      "basket": "17",
+      "par": 3
+    },
+    {
+      "tee": "18",
+      "basket": "18",
+      "par": 3
+    },
+    {
+      "tee": "19",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "20",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "21",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "22",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "23",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "24",
+      "basket": "6",
+      "par": 3
+    },
+    {
+      "tee": "25",
+      "basket": "7",
+      "par": 3
+    },
+    {
+      "tee": "26",
+      "basket": "8",
+      "par": 3
+    },
+    {
+      "tee": "27",
+      "basket": "9",
+      "par": 3
+    },
+    {
+      "tee": "28",
+      "basket": "10",
+      "par": 3
+    },
+    {
+      "tee": "29",
+      "basket": "11",
+      "par": 3
+    },
+    {
+      "tee": "30",
+      "basket": "12",
+      "par": 3
+    },
+    {
+      "tee": "31",
+      "basket": "13",
+      "par": 3
+    },
+    {
+      "tee": "32",
+      "basket": "14",
+      "par": 3
+    },
+    {
+      "tee": "33",
+      "basket": "15",
+      "par": 3
+    },
+    {
+      "tee": "34",
+      "basket": "16",
+      "par": 3
+    },
+    {
+      "tee": "35",
+      "basket": "17",
+      "par": 3
+    },
+    {
+      "tee": "36",
+      "basket": "18",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

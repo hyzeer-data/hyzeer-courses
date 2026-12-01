@@ -1,0 +1,350 @@
+{
+  "id": "01a1fe8b-8242-7b7c-bcd5-27455ba7bf7f",
+  "url": "https://hyzeer.com/courses/01a1fe8b-8242-7b7c-bcd5-27455ba7bf7f",
+  "name": "Discgolf Mariatrost",
+  "countryCode": "AT",
+  "locality": "Graz",
+  "location": {
+    "lat": 47.104847,
+    "lng": 15.490493
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-21T14:38:38Z",
+  "metadata": {
+    "free_to_play": true,
+    "parking": true,
+    "website": "https://www.discgolfgraz.at/parcours/discgolf-mariatrost/"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    },
+    {
+      "name": "10"
+    },
+    {
+      "name": "11"
+    },
+    {
+      "name": "12"
+    },
+    {
+      "name": "13"
+    },
+    {
+      "name": "14"
+    },
+    {
+      "name": "15"
+    },
+    {
+      "name": "16"
+    },
+    {
+      "name": "17"
+    },
+    {
+      "name": "18"
+    },
+    {
+      "name": "19"
+    },
+    {
+      "name": "20"
+    },
+    {
+      "name": "21"
+    },
+    {
+      "name": "22"
+    },
+    {
+      "name": "23"
+    },
+    {
+      "name": "24"
+    },
+    {
+      "name": "25"
+    },
+    {
+      "name": "26"
+    },
+    {
+      "name": "27"
+    },
+    {
+      "name": "28"
+    },
+    {
+      "name": "29"
+    },
+    {
+      "name": "30"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    },
+    {
+      "name": "10"
+    },
+    {
+      "name": "11"
+    },
+    {
+      "name": "12"
+    },
+    {
+      "name": "13"
+    },
+    {
+      "name": "14"
+    },
+    {
+      "name": "15"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3
+    },
+    {
+      "tee": "10",
+      "basket": "10",
+      "par": 3
+    },
+    {
+      "tee": "11",
+      "basket": "11",
+      "par": 3
+    },
+    {
+      "tee": "12",
+      "basket": "12",
+      "par": 3
+    },
+    {
+      "tee": "13",
+      "basket": "13",
+      "par": 3
+    },
+    {
+      "tee": "14",
+      "basket": "14",
+      "par": 3
+    },
+    {
+      "tee": "15",
+      "basket": "15",
+      "par": 3
+    },
+    {
+      "tee": "16",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "17",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "18",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "19",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "20",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "21",
+      "basket": "6",
+      "par": 3
+    },
+    {
+      "tee": "22",
+      "basket": "7",
+      "par": 3
+    },
+    {
+      "tee": "23",
+      "basket": "8",
+      "par": 3
+    },
+    {
+      "tee": "24",
+      "basket": "9",
+      "par": 3
+    },
+    {
+      "tee": "25",
+      "basket": "10",
+      "par": 3
+    },
+    {
+      "tee": "26",
+      "basket": "11",
+      "par": 3
+    },
+    {
+      "tee": "27",
+      "basket": "12",
+      "par": 3
+    },
+    {
+      "tee": "28",
+      "basket": "13",
+      "par": 3
+    },
+    {
+      "tee": "29",
+      "basket": "14",
+      "par": 3
+    },
+    {
+      "tee": "30",
+      "basket": "15",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

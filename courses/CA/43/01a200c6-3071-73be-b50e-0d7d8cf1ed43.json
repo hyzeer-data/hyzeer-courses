@@ -1,0 +1,69 @@
+{
+  "id": "01a200c6-3071-73be-b50e-0d7d8cf1ed43",
+  "url": "https://hyzeer.com/courses/01a200c6-3071-73be-b50e-0d7d8cf1ed43",
+  "name": "Margaret Greene Park 3 hole",
+  "countryCode": "CA",
+  "locality": "Guelph",
+  "location": {
+    "lat": 43.530823,
+    "lng": -80.282143
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T01:01:58Z",
+  "metadata": {
+    "website": "https://guelph.ca/living/recreation/parks/disc-golf"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

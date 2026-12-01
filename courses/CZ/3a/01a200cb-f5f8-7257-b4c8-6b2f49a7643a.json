@@ -1,0 +1,118 @@
+{
+  "id": "01a200cb-f5f8-7257-b4c8-6b2f49a7643a",
+  "url": "https://hyzeer.com/courses/01a200cb-f5f8-7257-b4c8-6b2f49a7643a",
+  "name": "Discgolfové hřiště Duchcov",
+  "countryCode": "CZ",
+  "locality": "Duchcov",
+  "location": {
+    "lat": 50.608111,
+    "lng": 13.752631
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T01:08:16Z",
+  "metadata": {
+    "free_to_play": true,
+    "website": "https://www.duchcov.cz/discgolfove-hriste/ds-1654"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 4
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

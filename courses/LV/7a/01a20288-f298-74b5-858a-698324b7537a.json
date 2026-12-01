@@ -1,0 +1,83 @@
+{
+  "id": "01a20288-f298-74b5-858a-698324b7537a",
+  "url": "https://hyzeer.com/courses/01a20288-f298-74b5-858a-698324b7537a",
+  "name": "Disku golfa laukums Vecumniekos",
+  "countryCode": "LV",
+  "locality": "Vecumnieki",
+  "location": {
+    "lat": 56.603975,
+    "lng": 24.533746
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T09:14:19Z",
+  "metadata": {
+    "dogs_allowed": true,
+    "free_to_play": true,
+    "website": "https://visit.bauska.lv/en/objects/disc-golf-course-vecumnieki"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

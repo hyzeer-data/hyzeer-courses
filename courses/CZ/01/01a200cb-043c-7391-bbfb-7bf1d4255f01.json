@@ -1,0 +1,106 @@
+{
+  "id": "01a200cb-043c-7391-bbfb-7bf1d4255f01",
+  "url": "https://hyzeer.com/courses/01a200cb-043c-7391-bbfb-7bf1d4255f01",
+  "name": "DiscGolfPark Sezemice",
+  "countryCode": "CZ",
+  "locality": "Sezemice",
+  "location": {
+    "lat": 50.063122,
+    "lng": 15.850789
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T01:07:14Z",
+  "metadata": {
+    "parking": true,
+    "website": "https://discgolfpark.cz/hriste/discgolfpark-sezemice"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

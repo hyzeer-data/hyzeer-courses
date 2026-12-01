@@ -1,0 +1,70 @@
+{
+  "id": "01a200c7-c679-7462-bd23-a007446d886b",
+  "url": "https://hyzeer.com/courses/01a200c7-c679-7462-bd23-a007446d886b",
+  "name": "Heritage Hills (3 Basket Course)",
+  "countryCode": "CA",
+  "locality": "Sherwood Park",
+  "location": {
+    "lat": 53.535367,
+    "lng": -113.255418
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T01:03:42Z",
+  "metadata": {
+    "free_to_play": true,
+    "website": "https://strathcona.ca/recreation-events/activities/disc-golf"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

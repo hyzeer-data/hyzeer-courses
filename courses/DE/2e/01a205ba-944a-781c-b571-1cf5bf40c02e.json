@@ -1,0 +1,214 @@
+{
+  "id": "01a205ba-944a-781c-b571-1cf5bf40c02e",
+  "url": "https://hyzeer.com/courses/01a205ba-944a-781c-b571-1cf5bf40c02e",
+  "name": "Discgolf-Parcours Vahrenheide",
+  "countryCode": "DE",
+  "locality": "Hannover",
+  "location": {
+    "lat": 52.413788,
+    "lng": 9.761743
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-23T00:07:23Z",
+  "metadata": {
+    "free_to_play": true,
+    "website": "https://www.hannover.de/Kultur-Freizeit/Naherholung/Raus-in-die-Natur/Bewegen/Discgolf-Parcours"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    },
+    {
+      "name": "10"
+    },
+    {
+      "name": "11"
+    },
+    {
+      "name": "12"
+    },
+    {
+      "name": "13"
+    },
+    {
+      "name": "14"
+    },
+    {
+      "name": "15"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    },
+    {
+      "name": "9"
+    },
+    {
+      "name": "10"
+    },
+    {
+      "name": "11"
+    },
+    {
+      "name": "12"
+    },
+    {
+      "name": "13"
+    },
+    {
+      "name": "14"
+    },
+    {
+      "name": "15"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3
+    },
+    {
+      "tee": "10",
+      "basket": "10",
+      "par": 3
+    },
+    {
+      "tee": "11",
+      "basket": "11",
+      "par": 3
+    },
+    {
+      "tee": "12",
+      "basket": "12",
+      "par": 3
+    },
+    {
+      "tee": "13",
+      "basket": "13",
+      "par": 3
+    },
+    {
+      "tee": "14",
+      "basket": "14",
+      "par": 3
+    },
+    {
+      "tee": "15",
+      "basket": "15",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

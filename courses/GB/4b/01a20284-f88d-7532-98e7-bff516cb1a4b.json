@@ -1,0 +1,105 @@
+{
+  "id": "01a20284-f88d-7532-98e7-bff516cb1a4b",
+  "url": "https://hyzeer.com/courses/01a20284-f88d-7532-98e7-bff516cb1a4b",
+  "name": "The ARC Disc Golf Course",
+  "countryCode": "GB",
+  "locality": "Glasgow",
+  "location": {
+    "lat": 55.89368,
+    "lng": -4.240575
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T09:09:58Z",
+  "metadata": {
+    "website": "https://www.glasgowdiscgolfclub.co.uk/course/arc"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

@@ -1,0 +1,96 @@
+{
+  "id": "01a20284-b357-7cb8-adb9-2f13f0b6149d",
+  "url": "https://hyzeer.com/courses/01a20284-b357-7cb8-adb9-2f13f0b6149d",
+  "name": "Moors Valley Disc Golf",
+  "countryCode": "GB",
+  "locality": "Ringwood",
+  "location": {
+    "lat": 50.85512,
+    "lng": -1.852224
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T09:09:40Z",
+  "metadata": {
+    "free_to_play": false,
+    "parking": true,
+    "toilet": true,
+    "website": "https://moors-valley.co.uk/activity/5-hole-pitch-putt-and-frisbee-disc-golf-family-friendly/"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

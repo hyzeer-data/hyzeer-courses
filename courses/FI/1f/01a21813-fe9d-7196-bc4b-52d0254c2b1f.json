@@ -1,0 +1,107 @@
+{
+  "id": "01a21813-fe9d-7196-bc4b-52d0254c2b1f",
+  "url": "https://hyzeer.com/courses/01a21813-fe9d-7196-bc4b-52d0254c2b1f",
+  "name": "Harvialan frisbeegolfrata",
+  "countryCode": "FI",
+  "locality": "Hämeenlinna",
+  "location": {
+    "lat": 60.9679,
+    "lng": 24.5736
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-26T13:38:13Z",
+  "metadata": {
+    "free_to_play": true,
+    "parking": true,
+    "toilet": true
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

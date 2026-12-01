@@ -1,0 +1,106 @@
+{
+  "id": "01a200c5-1453-74a0-8fce-eeb3e10c7b8d",
+  "url": "https://hyzeer.com/courses/01a200c5-1453-74a0-8fce-eeb3e10c7b8d",
+  "name": "Greengrove Park Disc Golf Course",
+  "countryCode": "CA",
+  "locality": "Sherwood Park",
+  "location": {
+    "lat": 53.530554,
+    "lng": -113.282378
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T01:00:45Z",
+  "metadata": {
+    "free_to_play": true,
+    "website": "https://www.strathcona.ca/council-county/plans-and-reports/strategiesframeworks/open-space-facility-projects/parks-fields-trails/greengrove-park-disc-golf-course/"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

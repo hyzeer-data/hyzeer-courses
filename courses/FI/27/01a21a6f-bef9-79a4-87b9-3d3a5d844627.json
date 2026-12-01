@@ -1,0 +1,69 @@
+{
+  "id": "01a21a6f-bef9-79a4-87b9-3d3a5d844627",
+  "url": "https://hyzeer.com/courses/01a21a6f-bef9-79a4-87b9-3d3a5d844627",
+  "name": "Metsokankaan koulun frisbeegolfrata",
+  "countryCode": "FI",
+  "locality": "Oulu",
+  "location": {
+    "lat": 64.9453,
+    "lng": 25.5446
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-27T00:37:40Z",
+  "metadata": {
+    "free_to_play": true
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

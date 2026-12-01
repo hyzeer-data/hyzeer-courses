@@ -1,0 +1,83 @@
+{
+  "id": "01a20270-3097-7daf-aa2b-e9edd34b70bb",
+  "url": "https://hyzeer.com/courses/01a20270-3097-7daf-aa2b-e9edd34b70bb",
+  "name": "Viileke frisbee",
+  "countryCode": "FI",
+  "locality": "Rautavaara (Kangaslahti village)",
+  "location": {
+    "lat": 63.4108,
+    "lng": 28.111
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T08:47:16Z",
+  "metadata": {
+    "free_to_play": true,
+    "toilet": true,
+    "website": "https://www.kangaslahti.fi/frisbeegolf"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

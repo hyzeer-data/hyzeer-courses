@@ -1,0 +1,105 @@
+{
+  "id": "01a21a6f-0010-7edd-ab45-3ef97b622b09",
+  "url": "https://hyzeer.com/courses/01a21a6f-0010-7edd-ab45-3ef97b622b09",
+  "name": "Saamelaisalueen koulutuskeskus",
+  "countryCode": "FI",
+  "locality": "Inari",
+  "location": {
+    "lat": 69.069448,
+    "lng": 27.111819
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-27T00:36:51Z",
+  "metadata": {
+    "free_to_play": true
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

@@ -1,0 +1,97 @@
+{
+  "id": "01a1fe20-59cd-7e12-83a0-43366d780873",
+  "url": "https://hyzeer.com/courses/01a1fe20-59cd-7e12-83a0-43366d780873",
+  "name": "Sylvia Gibbs Park Disc Golf",
+  "countryCode": "AU",
+  "locality": "Everton Hills",
+  "location": {
+    "lat": -27.381906,
+    "lng": 152.978002
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-21T12:41:35Z",
+  "metadata": {
+    "dogs_allowed": true,
+    "drinking_water": true,
+    "free_to_play": true,
+    "toilet": true,
+    "website": "https://www.moretonbay.qld.gov.au/Services/Sport-Recreation/Parks/Sylvia-Gibbs-Park"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

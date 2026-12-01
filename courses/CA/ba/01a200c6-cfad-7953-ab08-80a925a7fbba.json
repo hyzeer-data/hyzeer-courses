@@ -1,0 +1,70 @@
+{
+  "id": "01a200c6-cfad-7953-ab08-80a925a7fbba",
+  "url": "https://hyzeer.com/courses/01a200c6-cfad-7953-ab08-80a925a7fbba",
+  "name": "Disc Golf, Windsor Park",
+  "countryCode": "CA",
+  "locality": "Dorval",
+  "location": {
+    "lat": 45.449196,
+    "lng": -73.743518
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T01:02:39Z",
+  "metadata": {
+    "free_to_play": true,
+    "website": "https://ville.dorval.qc.ca/en/facilities/page/disc-golf"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

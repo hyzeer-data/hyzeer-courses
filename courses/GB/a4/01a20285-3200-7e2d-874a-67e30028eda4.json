@@ -1,0 +1,70 @@
+{
+  "id": "01a20285-3200-7e2d-874a-67e30028eda4",
+  "url": "https://hyzeer.com/courses/01a20285-3200-7e2d-874a-67e30028eda4",
+  "name": "Springfield Disc Golf Course",
+  "countryCode": "GB",
+  "locality": "Forest Hall, Newcastle upon Tyne",
+  "location": {
+    "lat": 55.021709,
+    "lng": -1.565389
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T09:10:13Z",
+  "metadata": {
+    "free_to_play": true,
+    "website": "https://www.springfieldcommunity.org.uk/discgolf"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

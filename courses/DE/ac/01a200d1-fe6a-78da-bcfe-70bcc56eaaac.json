@@ -1,0 +1,81 @@
+{
+  "id": "01a200d1-fe6a-78da-bcfe-70bcc56eaaac",
+  "url": "https://hyzeer.com/courses/01a200d1-fe6a-78da-bcfe-70bcc56eaaac",
+  "name": "Discgolf-Anlage Westpark Germering",
+  "countryCode": "DE",
+  "locality": "Germering",
+  "location": {
+    "lat": 48.117266,
+    "lng": 11.351005
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T01:14:51Z",
+  "metadata": {
+    "website": "https://www.germering.de/germering/site.nsf/id/pa_discgolf.html"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

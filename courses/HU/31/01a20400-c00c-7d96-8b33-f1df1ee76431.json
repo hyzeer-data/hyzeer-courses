@@ -1,0 +1,131 @@
+{
+  "id": "01a20400-c00c-7d96-8b33-f1df1ee76431",
+  "url": "https://hyzeer.com/courses/01a20400-c00c-7d96-8b33-f1df1ee76431",
+  "name": "Tócóskerti Disc Golf Park",
+  "countryCode": "HU",
+  "locality": "Debrecen",
+  "location": {
+    "lat": 47.518503,
+    "lng": 21.602624
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T16:04:47Z",
+  "metadata": {
+    "free_to_play": true,
+    "toilet": false,
+    "website": "https://dfse.hu/discgolfpark/"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    },
+    {
+      "name": "7"
+    },
+    {
+      "name": "8"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

@@ -1,0 +1,414 @@
+{
+  "id": "01a1fdcf-8acf-7e23-bf5b-7cbcf16c3e34",
+  "url": "https://hyzeer.com/courses/01a1fdcf-8acf-7e23-bf5b-7cbcf16c3e34",
+  "name": "DiscGolfPark Ruše-Areh",
+  "countryCode": "SI",
+  "locality": "Ruše",
+  "location": {
+    "lat": 46.496432,
+    "lng": 15.50866
+  },
+  "status": "active",
+  "version": 2,
+  "lastChangedAt": "2026-11-22T14:11:42Z",
+  "metadata": {
+    "drinking_water": true,
+    "free_to_play": true,
+    "parking": true,
+    "website": "https://diskgolf.si/igrisce/areh/"
+  },
+  "tees": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 46.496343,
+        "lng": 15.508538
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 46.496044,
+        "lng": 15.509042
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 46.495663,
+        "lng": 15.510179
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 46.495767,
+        "lng": 15.511467
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 46.496018,
+        "lng": 15.512459
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 46.495918,
+        "lng": 15.513479
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 46.4956,
+        "lng": 15.51409
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 46.495855,
+        "lng": 15.513833
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 46.497044,
+        "lng": 15.513983
+      }
+    },
+    {
+      "name": "10",
+      "location": {
+        "lat": 46.496875,
+        "lng": 15.512317
+      }
+    },
+    {
+      "name": "11",
+      "location": {
+        "lat": 46.496365,
+        "lng": 15.511553
+      }
+    },
+    {
+      "name": "12",
+      "location": {
+        "lat": 46.496269,
+        "lng": 15.509439
+      }
+    },
+    {
+      "name": "13",
+      "location": {
+        "lat": 46.496646,
+        "lng": 15.508189
+      }
+    },
+    {
+      "name": "14",
+      "location": {
+        "lat": 46.497728,
+        "lng": 15.509616
+      }
+    },
+    {
+      "name": "15",
+      "location": {
+        "lat": 46.498352,
+        "lng": 15.511982
+      }
+    },
+    {
+      "name": "16",
+      "location": {
+        "lat": 46.497447,
+        "lng": 15.51387
+      }
+    },
+    {
+      "name": "17",
+      "location": {
+        "lat": 46.49731,
+        "lng": 15.511848
+      }
+    },
+    {
+      "name": "18",
+      "location": {
+        "lat": 46.496786,
+        "lng": 15.511563
+      }
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 46.496154,
+        "lng": 15.508758
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 46.496029,
+        "lng": 15.510185
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 46.495889,
+        "lng": 15.510963
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 46.495833,
+        "lng": 15.512486
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 46.496324,
+        "lng": 15.512937
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 46.495431,
+        "lng": 15.513597
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 46.495944,
+        "lng": 15.515023
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 46.496609,
+        "lng": 15.51342
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 46.497023,
+        "lng": 15.51277
+      }
+    },
+    {
+      "name": "10",
+      "location": {
+        "lat": 46.496428,
+        "lng": 15.511923
+      }
+    },
+    {
+      "name": "11",
+      "location": {
+        "lat": 46.496273,
+        "lng": 15.510356
+      }
+    },
+    {
+      "name": "12",
+      "location": {
+        "lat": 46.496402,
+        "lng": 15.508785
+      }
+    },
+    {
+      "name": "13",
+      "location": {
+        "lat": 46.497384,
+        "lng": 15.509418
+      }
+    },
+    {
+      "name": "14",
+      "location": {
+        "lat": 46.498348,
+        "lng": 15.511569
+      }
+    },
+    {
+      "name": "15",
+      "location": {
+        "lat": 46.497572,
+        "lng": 15.513564
+      }
+    },
+    {
+      "name": "16",
+      "location": {
+        "lat": 46.49748,
+        "lng": 15.51276
+      }
+    },
+    {
+      "name": "17",
+      "location": {
+        "lat": 46.496945,
+        "lng": 15.510507
+      }
+    },
+    {
+      "name": "18",
+      "location": {
+        "lat": 46.496538,
+        "lng": 15.510694
+      }
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3,
+      "distanceM": 27
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3,
+      "distanceM": 87
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3,
+      "distanceM": 65
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3,
+      "distanceM": 78
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3,
+      "distanceM": 50
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3,
+      "distanceM": 55
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3,
+      "distanceM": 81
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3,
+      "distanceM": 90
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 4,
+      "distanceM": 93
+    },
+    {
+      "tee": "10",
+      "basket": "10",
+      "par": 3,
+      "distanceM": 58
+    },
+    {
+      "tee": "11",
+      "basket": "11",
+      "par": 3,
+      "distanceM": 92
+    },
+    {
+      "tee": "12",
+      "basket": "12",
+      "par": 3,
+      "distanceM": 52
+    },
+    {
+      "tee": "13",
+      "basket": "13",
+      "par": 3,
+      "distanceM": 125
+    },
+    {
+      "tee": "14",
+      "basket": "14",
+      "par": 4,
+      "distanceM": 165
+    },
+    {
+      "tee": "15",
+      "basket": "15",
+      "par": 4,
+      "distanceM": 149
+    },
+    {
+      "tee": "16",
+      "basket": "16",
+      "par": 3,
+      "distanceM": 85
+    },
+    {
+      "tee": "17",
+      "basket": "17",
+      "par": 4,
+      "distanceM": 110
+    },
+    {
+      "tee": "18",
+      "basket": "18",
+      "par": 3,
+      "distanceM": 72
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

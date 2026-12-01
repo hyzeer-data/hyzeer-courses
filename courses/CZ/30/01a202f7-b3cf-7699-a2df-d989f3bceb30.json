@@ -1,0 +1,106 @@
+{
+  "id": "01a202f7-b3cf-7699-a2df-d989f3bceb30",
+  "url": "https://hyzeer.com/courses/01a202f7-b3cf-7699-a2df-d989f3bceb30",
+  "name": "Discgolfové Město Albrechtice",
+  "countryCode": "CZ",
+  "locality": "Město Albrechtice",
+  "location": {
+    "lat": 50.162142,
+    "lng": 17.56833
+  },
+  "status": "active",
+  "version": 1,
+  "lastChangedAt": "2026-11-22T11:15:17Z",
+  "metadata": {
+    "parking": true,
+    "website": "https://www.mesto-albrechtice.cz/volny-cas/turistika-a-volny-cas/discgolfove-hriste-v-parku-bedricha-smetany-2284cs.html"
+  },
+  "tees": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1"
+    },
+    {
+      "name": "2"
+    },
+    {
+      "name": "3"
+    },
+    {
+      "name": "4"
+    },
+    {
+      "name": "5"
+    },
+    {
+      "name": "6"
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

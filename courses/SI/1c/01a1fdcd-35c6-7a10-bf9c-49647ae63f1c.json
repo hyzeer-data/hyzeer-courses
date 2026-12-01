@@ -1,0 +1,223 @@
+{
+  "id": "01a1fdcd-35c6-7a10-bf9c-49647ae63f1c",
+  "url": "https://hyzeer.com/courses/01a1fdcd-35c6-7a10-bf9c-49647ae63f1c",
+  "name": "Multigolf Lokve",
+  "countryCode": "SI",
+  "locality": "Trnovo pri Gorici",
+  "location": {
+    "lat": 46.011713,
+    "lng": 13.792093
+  },
+  "status": "active",
+  "version": 4,
+  "lastChangedAt": "2026-11-22T14:14:56Z",
+  "metadata": {
+    "free_to_play": false,
+    "website": "https://www.sz-ng.si/objekti/multigolf-lokve"
+  },
+  "tees": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 46.011853,
+        "lng": 13.792729
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 46.012432,
+        "lng": 13.792309
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 46.012917,
+        "lng": 13.792159
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 46.013661,
+        "lng": 13.792087
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 46.013837,
+        "lng": 13.791573
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 46.014229,
+        "lng": 13.790732
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 46.014479,
+        "lng": 13.791561
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 46.014232,
+        "lng": 13.792227
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 46.014123,
+        "lng": 13.791642
+      }
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 46.012146,
+        "lng": 13.792544
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 46.012794,
+        "lng": 13.792185
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 46.013403,
+        "lng": 13.792282
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 46.013861,
+        "lng": 13.791742
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 46.01413,
+        "lng": 13.790949
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 46.014532,
+        "lng": 13.791419
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 46.014223,
+        "lng": 13.791855
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 46.014194,
+        "lng": 13.791536
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 46.013962,
+        "lng": 13.792093
+      }
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3,
+      "distanceM": 36
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3,
+      "distanceM": 41
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3,
+      "distanceM": 55
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3,
+      "distanceM": 35
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3,
+      "distanceM": 58
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3,
+      "distanceM": 63
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3,
+      "distanceM": 36
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3,
+      "distanceM": 54
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3,
+      "distanceM": 39
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}
