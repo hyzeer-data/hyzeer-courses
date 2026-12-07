@@ -9,159 +9,262 @@
     "lng": 27.7788
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-26T13:22:38Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-02T15:43:11Z",
   "metadata": {
     "free_to_play": true,
     "website": "https://www.vesileppisliikuntapalvelut.fi/frisbee-golf"
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 62.486889,
+        "lng": 27.780009
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 62.485954,
+        "lng": 27.780658
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 62.485771,
+        "lng": 27.78165
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 62.485057,
+        "lng": 27.784413
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 62.484507,
+        "lng": 27.785068
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 62.484666,
+        "lng": 27.782847
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 62.484631,
+        "lng": 27.782637
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 62.486106,
+        "lng": 27.778088
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 62.486338,
+        "lng": 27.779059
+      }
     },
     {
-      "name": "10"
+      "name": "10",
+      "location": {
+        "lat": 62.487015,
+        "lng": 27.776935
+      }
     },
     {
-      "name": "11"
+      "name": "11",
+      "location": {
+        "lat": 62.487278,
+        "lng": 27.775825
+      }
     },
     {
-      "name": "12"
-    },
-    {
-      "name": "13"
+      "name": "12",
+      "location": {
+        "lat": 62.487741,
+        "lng": 27.775803
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 62.486222,
+        "lng": 27.780223
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 62.485714,
+        "lng": 27.781425
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 62.485308,
+        "lng": 27.783501
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 62.484641,
+        "lng": 27.784515
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 62.484606,
+        "lng": 27.783442
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 62.48529,
+        "lng": 27.782879
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 62.48504,
+        "lng": 27.781527
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 62.48647,
+        "lng": 27.778603
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 62.486797,
+        "lng": 27.777016
+      }
     },
     {
-      "name": "10"
+      "name": "10",
+      "location": {
+        "lat": 62.487439,
+        "lng": 27.776007
+      }
     },
     {
-      "name": "11"
+      "name": "11",
+      "location": {
+        "lat": 62.487823,
+        "lng": 27.775363
+      }
     },
     {
-      "name": "12"
-    },
-    {
-      "name": "13"
+      "name": "12",
+      "location": {
+        "lat": 62.487193,
+        "lng": 27.776908
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 75
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 48
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 108
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 3,
+      "distanceM": 47
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 84
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 69
     },
     {
       "tee": "7",
       "basket": "7",
-      "par": 3
+      "par": 3,
+      "distanceM": 73
     },
     {
       "tee": "8",
       "basket": "8",
-      "par": 3
+      "par": 3,
+      "distanceM": 48
     },
     {
       "tee": "9",
       "basket": "9",
-      "par": 3
+      "par": 3,
+      "distanceM": 117,
+      "line": [
+        [
+          27.778641,
+          62.486618
+        ]
+      ]
     },
     {
       "tee": "10",
       "basket": "10",
-      "par": 3
+      "par": 3,
+      "distanceM": 67
     },
     {
       "tee": "11",
       "basket": "11",
-      "par": 3
+      "par": 3,
+      "distanceM": 65
     },
     {
       "tee": "12",
       "basket": "12",
-      "par": 3
-    },
-    {
-      "tee": "13",
-      "basket": "13",
-      "par": 3
+      "par": 3,
+      "distanceM": 83
     }
   ],
   "layouts": [
@@ -180,8 +283,7 @@
         9,
         10,
         11,
-        12,
-        13
+        12
       ]
     }
   ],

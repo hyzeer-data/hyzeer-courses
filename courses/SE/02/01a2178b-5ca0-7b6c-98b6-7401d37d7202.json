@@ -9,114 +9,195 @@
     "lng": 22.368553
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-26T11:08:58Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-02T15:53:33Z",
   "metadata": {
     "website": "https://luleadiscgolf.se/kangson-ranea/"
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 65.84269,
+        "lng": 22.36836
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 65.842391,
+        "lng": 22.368022
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 65.841975,
+        "lng": 22.367088
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 65.842221,
+        "lng": 22.368275
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 65.841499,
+        "lng": 22.369673
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 65.841165,
+        "lng": 22.370273
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 65.841754,
+        "lng": 22.37099
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 65.842269,
+        "lng": 22.371103
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 65.842208,
+        "lng": 22.36979
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 65.8425,
+        "lng": 22.367503
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 65.842208,
+        "lng": 22.367188
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 65.842112,
+        "lng": 22.368022
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 65.841492,
+        "lng": 22.369357
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 65.841128,
+        "lng": 22.369844
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 65.841564,
+        "lng": 22.369989
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 65.841992,
+        "lng": 22.371608
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 65.842223,
+        "lng": 22.370147
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 65.842597,
+        "lng": 22.368965
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 44
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 43
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 45
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 4,
+      "distanceM": 95
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 42
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 46
     },
     {
       "tee": "7",
       "basket": "7",
-      "par": 3
+      "par": 3,
+      "distanceM": 39
     },
     {
       "tee": "8",
       "basket": "8",
-      "par": 3
+      "par": 3,
+      "distanceM": 44
     },
     {
       "tee": "9",
       "basket": "9",
-      "par": 3
+      "par": 3,
+      "distanceM": 57
     }
   ],
   "layouts": [

@@ -1,0 +1,492 @@
+{
+  "id": "01a24719-f408-7250-923a-bf272cabcde9",
+  "url": "https://hyzeer.com/courses/01a24719-f408-7250-923a-bf272cabcde9",
+  "name": "Cottonwood Creek Park Disc Golf Course",
+  "description": "Public Park. Free to play. Street parking",
+  "countryCode": "US",
+  "location": {
+    "lat": 38.928851,
+    "lng": -104.760527
+  },
+  "status": "active",
+  "version": 2,
+  "lastChangedAt": "2026-12-05T17:20:39Z",
+  "metadata": {},
+  "tees": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 38.928843,
+        "lng": -104.76053
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 38.929672,
+        "lng": -104.759882
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 38.928813,
+        "lng": -104.759978
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 38.929801,
+        "lng": -104.75927
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 38.930123,
+        "lng": -104.760651
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 38.930295,
+        "lng": -104.762173
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 38.930306,
+        "lng": -104.762889
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 38.930179,
+        "lng": -104.763145
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 38.930194,
+        "lng": -104.762008
+      }
+    },
+    {
+      "name": "10",
+      "location": {
+        "lat": 38.929754,
+        "lng": -104.761407
+      }
+    },
+    {
+      "name": "11",
+      "location": {
+        "lat": 38.930019,
+        "lng": -104.762651
+      }
+    },
+    {
+      "name": "12",
+      "location": {
+        "lat": 38.930059,
+        "lng": -104.76387
+      }
+    },
+    {
+      "name": "13",
+      "location": {
+        "lat": 38.929952,
+        "lng": -104.764692
+      }
+    },
+    {
+      "name": "14",
+      "location": {
+        "lat": 38.929578,
+        "lng": -104.763764
+      }
+    },
+    {
+      "name": "15",
+      "location": {
+        "lat": 38.929498,
+        "lng": -104.763941
+      }
+    },
+    {
+      "name": "16",
+      "location": {
+        "lat": 38.92982,
+        "lng": -104.763345
+      }
+    },
+    {
+      "name": "17",
+      "location": {
+        "lat": 38.929281,
+        "lng": -104.762428
+      }
+    },
+    {
+      "name": "18",
+      "location": {
+        "lat": 38.929724,
+        "lng": -104.761806
+      }
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 38.92963,
+        "lng": -104.76039
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 38.928943,
+        "lng": -104.760332
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 38.929481,
+        "lng": -104.759586
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 38.929878,
+        "lng": -104.760622
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 38.930377,
+        "lng": -104.761838
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 38.930322,
+        "lng": -104.762747
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 38.930116,
+        "lng": -104.763741
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 38.930058,
+        "lng": -104.762087
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 38.929821,
+        "lng": -104.76097
+      }
+    },
+    {
+      "name": "10",
+      "location": {
+        "lat": 38.929888,
+        "lng": -104.76274
+      }
+    },
+    {
+      "name": "11",
+      "location": {
+        "lat": 38.929992,
+        "lng": -104.763579
+      }
+    },
+    {
+      "name": "12",
+      "location": {
+        "lat": 38.929774,
+        "lng": -104.764661
+      }
+    },
+    {
+      "name": "13",
+      "location": {
+        "lat": 38.929765,
+        "lng": -104.763678
+      }
+    },
+    {
+      "name": "14",
+      "location": {
+        "lat": 38.929603,
+        "lng": -104.764702
+      }
+    },
+    {
+      "name": "15",
+      "location": {
+        "lat": 38.929423,
+        "lng": -104.762932
+      }
+    },
+    {
+      "name": "16",
+      "location": {
+        "lat": 38.929406,
+        "lng": -104.762567
+      }
+    },
+    {
+      "name": "17",
+      "location": {
+        "lat": 38.929636,
+        "lng": -104.761977
+      }
+    },
+    {
+      "name": "18",
+      "location": {
+        "lat": 38.929315,
+        "lng": -104.761092
+      }
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3,
+      "distanceM": 88
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3,
+      "distanceM": 90
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3,
+      "distanceM": 82
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3,
+      "distanceM": 117
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3,
+      "distanceM": 106
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3,
+      "distanceM": 50,
+      "line": [
+        [
+          -104.762383,
+          38.930309
+        ]
+      ]
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3,
+      "distanceM": 77,
+      "line": [
+        [
+          -104.763355,
+          38.930263
+        ]
+      ]
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3,
+      "distanceM": 92,
+      "line": [
+        [
+          -104.762536,
+          38.930191
+        ]
+      ]
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3,
+      "distanceM": 99,
+      "line": [
+        [
+          -104.761391,
+          38.930054
+        ]
+      ]
+    },
+    {
+      "tee": "10",
+      "basket": "10",
+      "par": 3,
+      "distanceM": 116,
+      "line": [
+        [
+          -104.76208,
+          38.929875
+        ]
+      ]
+    },
+    {
+      "tee": "11",
+      "basket": "11",
+      "par": 3,
+      "distanceM": 80,
+      "line": [
+        [
+          -104.763203,
+          38.930094
+        ]
+      ]
+    },
+    {
+      "tee": "12",
+      "basket": "12",
+      "par": 3,
+      "distanceM": 75,
+      "line": [
+        [
+          -104.764322,
+          38.929972
+        ]
+      ]
+    },
+    {
+      "tee": "13",
+      "basket": "13",
+      "par": 3,
+      "distanceM": 90,
+      "line": [
+        [
+          -104.764139,
+          38.929899
+        ]
+      ]
+    },
+    {
+      "tee": "14",
+      "basket": "14",
+      "par": 3,
+      "distanceM": 81
+    },
+    {
+      "tee": "15",
+      "basket": "15",
+      "par": 3,
+      "distanceM": 88
+    },
+    {
+      "tee": "16",
+      "basket": "16",
+      "par": 3,
+      "distanceM": 81
+    },
+    {
+      "tee": "17",
+      "basket": "17",
+      "par": 3,
+      "distanceM": 55,
+      "line": [
+        [
+          -104.762294,
+          38.929523
+        ]
+      ]
+    },
+    {
+      "tee": "18",
+      "basket": "18",
+      "par": 3,
+      "distanceM": 77,
+      "line": [
+        [
+          -104.761387,
+          38.929586
+        ]
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "mandos": [
+    {
+      "holes": [
+        6
+      ],
+      "location": {
+        "lat": 38.930339,
+        "lng": -104.762444
+      },
+      "pass": "right",
+      "bearingDeg": 271
+    },
+    {
+      "holes": [
+        6
+      ],
+      "location": {
+        "lat": 38.930307,
+        "lng": -104.762448
+      },
+      "pass": "left",
+      "bearingDeg": 273
+    }
+  ],
+  "obAreas": []
+}

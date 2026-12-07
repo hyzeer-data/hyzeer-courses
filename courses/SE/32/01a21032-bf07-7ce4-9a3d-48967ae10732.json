@@ -9,8 +9,8 @@
     "lng": 18.103121
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-25T00:54:50Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-04T00:09:17Z",
   "metadata": {
     "free_to_play": true,
     "parking": true,
@@ -18,206 +18,368 @@
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 59.136989,
+        "lng": 18.103065
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 59.136038,
+        "lng": 18.106537
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 59.135438,
+        "lng": 18.106485
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 59.134883,
+        "lng": 18.106701
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 59.135598,
+        "lng": 18.107333
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 59.137077,
+        "lng": 18.108939
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 59.136491,
+        "lng": 18.110969
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 59.13909,
+        "lng": 18.110604
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 59.139618,
+        "lng": 18.107622
+      }
     },
     {
-      "name": "10"
+      "name": "10",
+      "location": {
+        "lat": 59.139477,
+        "lng": 18.104554
+      }
     },
     {
-      "name": "11"
+      "name": "11",
+      "location": {
+        "lat": 59.140221,
+        "lng": 18.103412
+      }
     },
     {
-      "name": "12"
+      "name": "12",
+      "location": {
+        "lat": 59.141382,
+        "lng": 18.106349
+      }
     },
     {
-      "name": "13"
+      "name": "13",
+      "location": {
+        "lat": 59.140005,
+        "lng": 18.103693
+      }
     },
     {
-      "name": "14"
+      "name": "14",
+      "location": {
+        "lat": 59.139342,
+        "lng": 18.103138
+      }
     },
     {
-      "name": "15"
+      "name": "15",
+      "location": {
+        "lat": 59.138301,
+        "lng": 18.10371
+      }
     },
     {
-      "name": "16"
+      "name": "16",
+      "location": {
+        "lat": 59.137,
+        "lng": 18.106228
+      }
     },
     {
-      "name": "17"
+      "name": "17",
+      "location": {
+        "lat": 59.136923,
+        "lng": 18.106572
+      }
     },
     {
-      "name": "18"
+      "name": "18",
+      "location": {
+        "lat": 59.138195,
+        "lng": 18.106858
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 59.136593,
+        "lng": 18.105883
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 59.13574,
+        "lng": 18.106652
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 59.134931,
+        "lng": 18.106219
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 59.135498,
+        "lng": 18.106963
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 59.137047,
+        "lng": 18.108574
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 59.137188,
+        "lng": 18.110333
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 59.13728,
+        "lng": 18.111168
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 59.139173,
+        "lng": 18.107996
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 59.139631,
+        "lng": 18.105077
+      }
     },
     {
-      "name": "10"
+      "name": "10",
+      "location": {
+        "lat": 59.139988,
+        "lng": 18.104553
+      }
     },
     {
-      "name": "11"
+      "name": "11",
+      "location": {
+        "lat": 59.141718,
+        "lng": 18.105782
+      }
     },
     {
-      "name": "12"
+      "name": "12",
+      "location": {
+        "lat": 59.140316,
+        "lng": 18.104734
+      }
     },
     {
-      "name": "13"
+      "name": "13",
+      "location": {
+        "lat": 59.140185,
+        "lng": 18.101924
+      }
     },
     {
-      "name": "14"
+      "name": "14",
+      "location": {
+        "lat": 59.138771,
+        "lng": 18.104906
+      }
     },
     {
-      "name": "15"
+      "name": "15",
+      "location": {
+        "lat": 59.137592,
+        "lng": 18.104576
+      }
     },
     {
-      "name": "16"
+      "name": "16",
+      "location": {
+        "lat": 59.136408,
+        "lng": 18.106561
+      }
     },
     {
-      "name": "17"
+      "name": "17",
+      "location": {
+        "lat": 59.138398,
+        "lng": 18.108104
+      }
     },
     {
-      "name": "18"
+      "name": "18",
+      "location": {
+        "lat": 59.137071,
+        "lng": 18.105738
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 167
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 34
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 58
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 3,
+      "distanceM": 70
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 176
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 80
     },
     {
       "tee": "7",
       "basket": "7",
-      "par": 3
+      "par": 3,
+      "distanceM": 88
     },
     {
       "tee": "8",
       "basket": "8",
-      "par": 3
+      "par": 3,
+      "distanceM": 149
     },
     {
       "tee": "9",
       "basket": "9",
-      "par": 3
+      "par": 3,
+      "distanceM": 145
     },
     {
       "tee": "10",
       "basket": "10",
-      "par": 3
+      "par": 3,
+      "distanceM": 57
     },
     {
       "tee": "11",
       "basket": "11",
-      "par": 3
+      "par": 3,
+      "distanceM": 214
     },
     {
       "tee": "12",
       "basket": "12",
-      "par": 3
+      "par": 3,
+      "distanceM": 150
     },
     {
       "tee": "13",
       "basket": "13",
-      "par": 3
+      "par": 3,
+      "distanceM": 103
     },
     {
       "tee": "14",
       "basket": "14",
-      "par": 3
+      "par": 3,
+      "distanceM": 119
     },
     {
       "tee": "15",
       "basket": "15",
-      "par": 3
+      "par": 3,
+      "distanceM": 93
     },
     {
       "tee": "16",
       "basket": "16",
-      "par": 3
+      "par": 3,
+      "distanceM": 69
     },
     {
       "tee": "17",
       "basket": "17",
-      "par": 3
+      "par": 3,
+      "distanceM": 186
     },
     {
       "tee": "18",
       "basket": "18",
-      "par": 3
+      "par": 3,
+      "distanceM": 140
     }
   ],
   "layouts": [

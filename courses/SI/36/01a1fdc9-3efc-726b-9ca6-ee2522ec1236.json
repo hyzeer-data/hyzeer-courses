@@ -3,13 +3,14 @@
   "url": "https://hyzeer.com/courses/01a1fdc9-3efc-726b-9ca6-ee2522ec1236",
   "name": "Disk golf igrišče Stožice",
   "countryCode": "SI",
+  "locality": "Ljubljana",
   "location": {
     "lat": 46.086739,
     "lng": 14.53136
   },
   "status": "active",
   "version": 4,
-  "lastChangedAt": "2026-12-01T17:37:07Z",
+  "lastChangedAt": "2026-12-02T15:33:08Z",
   "metadata": {
     "dogs_allowed": true,
     "drinking_water": false,

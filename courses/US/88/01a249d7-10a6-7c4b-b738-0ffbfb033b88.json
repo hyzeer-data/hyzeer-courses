@@ -1,0 +1,219 @@
+{
+  "id": "01a249d7-10a6-7c4b-b738-0ffbfb033b88",
+  "url": "https://hyzeer.com/courses/01a249d7-10a6-7c4b-b738-0ffbfb033b88",
+  "name": "Bixler Lake West Disc Golf Course",
+  "countryCode": "US",
+  "location": {
+    "lat": 41.441392,
+    "lng": -85.253209
+  },
+  "status": "active",
+  "version": 2,
+  "lastChangedAt": "2026-12-06T05:42:01Z",
+  "metadata": {},
+  "tees": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 41.440744,
+        "lng": -85.252531
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 41.44146,
+        "lng": -85.252
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 41.442289,
+        "lng": -85.251838
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 41.442823,
+        "lng": -85.2524
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 41.441663,
+        "lng": -85.252442
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 41.441547,
+        "lng": -85.253186
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 41.441435,
+        "lng": -85.254344
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 41.440349,
+        "lng": -85.254217
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 41.441346,
+        "lng": -85.253735
+      }
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 41.441296,
+        "lng": -85.251841
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 41.442285,
+        "lng": -85.252007
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 41.443058,
+        "lng": -85.251929
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 41.441632,
+        "lng": -85.252245
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 41.441786,
+        "lng": -85.253556
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 41.441559,
+        "lng": -85.254274
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 41.440631,
+        "lng": -85.254179
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 41.440882,
+        "lng": -85.2538
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 41.441582,
+        "lng": -85.252609
+      }
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3,
+      "distanceM": 84
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3,
+      "distanceM": 92
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3,
+      "distanceM": 86
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 4,
+      "distanceM": 133
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3,
+      "distanceM": 94
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3,
+      "distanceM": 91
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3,
+      "distanceM": 91
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3,
+      "distanceM": 69
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3,
+      "distanceM": 97
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

@@ -9,82 +9,136 @@
     "lng": -113.95933
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-23T23:34:40Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-06T17:34:36Z",
   "metadata": {
     "free_to_play": false,
     "website": "https://auburnbayra.ca/disc-golf-rules-info/"
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 50.886143,
+        "lng": -113.958686
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 50.88548,
+        "lng": -113.958506
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 50.8859,
+        "lng": -113.959295
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 50.88529,
+        "lng": -113.958762
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 50.885118,
+        "lng": -113.959645
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 50.885771,
+        "lng": -113.959976
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 50.885647,
+        "lng": -113.958667
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 50.885743,
+        "lng": -113.959173
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 50.885479,
+        "lng": -113.959157
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 50.885208,
+        "lng": -113.959342
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 50.885545,
+        "lng": -113.960086
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 50.885474,
+        "lng": -113.959535
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 55
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 55
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 48
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 3,
+      "distanceM": 42
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 57
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 45
     }
   ],
   "layouts": [

@@ -1,0 +1,1097 @@
+{
+  "id": "01a24cb9-04a6-7ea7-9c9a-d691f0987a6b",
+  "url": "https://hyzeer.com/courses/01a24cb9-04a6-7ea7-9c9a-d691f0987a6b",
+  "name": "Shoaff Park Disc Golf Course",
+  "description": "Park-style course that's a mix of open holes, mature trees, with lettered holes in the woods. Course has shorter red tees and long blue tees.",
+  "countryCode": "US",
+  "location": {
+    "lat": 41.142393,
+    "lng": -85.097228
+  },
+  "status": "active",
+  "version": 2,
+  "lastChangedAt": "2026-12-06T19:52:10Z",
+  "metadata": {},
+  "tees": [
+    {
+      "name": "1B",
+      "location": {
+        "lat": 41.142636,
+        "lng": -85.097248
+      }
+    },
+    {
+      "name": "1R",
+      "location": {
+        "lat": 41.142477,
+        "lng": -85.097193
+      }
+    },
+    {
+      "name": "2B",
+      "location": {
+        "lat": 41.143505,
+        "lng": -85.096207
+      }
+    },
+    {
+      "name": "2R",
+      "location": {
+        "lat": 41.143644,
+        "lng": -85.096349
+      }
+    },
+    {
+      "name": "3B",
+      "location": {
+        "lat": 41.14405,
+        "lng": -85.097775
+      }
+    },
+    {
+      "name": "3R",
+      "location": {
+        "lat": 41.144008,
+        "lng": -85.097384
+      }
+    },
+    {
+      "name": "4B",
+      "location": {
+        "lat": 41.143433,
+        "lng": -85.097886
+      }
+    },
+    {
+      "name": "4R",
+      "location": {
+        "lat": 41.143414,
+        "lng": -85.09772
+      }
+    },
+    {
+      "name": "5B",
+      "location": {
+        "lat": 41.142118,
+        "lng": -85.09805
+      }
+    },
+    {
+      "name": "5R",
+      "location": {
+        "lat": 41.142289,
+        "lng": -85.097943
+      }
+    },
+    {
+      "name": "6B",
+      "location": {
+        "lat": 41.143135,
+        "lng": -85.098175
+      }
+    },
+    {
+      "name": "6R",
+      "location": {
+        "lat": 41.143021,
+        "lng": -85.098439
+      }
+    },
+    {
+      "name": "7B",
+      "location": {
+        "lat": 41.142377,
+        "lng": -85.098521
+      }
+    },
+    {
+      "name": "7R",
+      "location": {
+        "lat": 41.142515,
+        "lng": -85.098741
+      }
+    },
+    {
+      "name": "8B",
+      "location": {
+        "lat": 41.142026,
+        "lng": -85.099468
+      }
+    },
+    {
+      "name": "8R",
+      "location": {
+        "lat": 41.1424,
+        "lng": -85.098828
+      }
+    },
+    {
+      "name": "9B",
+      "location": {
+        "lat": 41.141897,
+        "lng": -85.098205
+      }
+    },
+    {
+      "name": "9R",
+      "location": {
+        "lat": 41.14203,
+        "lng": -85.098066
+      }
+    },
+    {
+      "name": "10B",
+      "location": {
+        "lat": 41.142059,
+        "lng": -85.097465
+      }
+    },
+    {
+      "name": "10R",
+      "location": {
+        "lat": 41.142556,
+        "lng": -85.096915
+      }
+    },
+    {
+      "name": "11B",
+      "location": {
+        "lat": 41.143234,
+        "lng": -85.096226
+      }
+    },
+    {
+      "name": "11R",
+      "location": {
+        "lat": 41.143348,
+        "lng": -85.096099
+      }
+    },
+    {
+      "name": "12B",
+      "location": {
+        "lat": 41.142381,
+        "lng": -85.095597
+      }
+    },
+    {
+      "name": "12R",
+      "location": {
+        "lat": 41.142548,
+        "lng": -85.095476
+      }
+    },
+    {
+      "name": "13B",
+      "location": {
+        "lat": 41.141925,
+        "lng": -85.095675
+      }
+    },
+    {
+      "name": "13R",
+      "location": {
+        "lat": 41.141701,
+        "lng": -85.095475
+      }
+    },
+    {
+      "name": "14B",
+      "location": {
+        "lat": 41.141299,
+        "lng": -85.094496
+      }
+    },
+    {
+      "name": "14R",
+      "location": {
+        "lat": 41.14122,
+        "lng": -85.094538
+      }
+    },
+    {
+      "name": "15B",
+      "location": {
+        "lat": 41.140423,
+        "lng": -85.094642
+      }
+    },
+    {
+      "name": "15R",
+      "location": {
+        "lat": 41.140227,
+        "lng": -85.094358
+      }
+    },
+    {
+      "name": "16B",
+      "location": {
+        "lat": 41.140714,
+        "lng": -85.095052
+      }
+    },
+    {
+      "name": "16R",
+      "location": {
+        "lat": 41.141233,
+        "lng": -85.095928
+      }
+    },
+    {
+      "name": "17B",
+      "location": {
+        "lat": 41.142061,
+        "lng": -85.097458
+      }
+    },
+    {
+      "name": "17R",
+      "location": {
+        "lat": 41.142177,
+        "lng": -85.096664
+      }
+    },
+    {
+      "name": "18B",
+      "location": {
+        "lat": 41.142541,
+        "lng": -85.095551
+      }
+    },
+    {
+      "name": "18R",
+      "location": {
+        "lat": 41.142452,
+        "lng": -85.095602
+      }
+    },
+    {
+      "name": "AB",
+      "location": {
+        "lat": 41.141653,
+        "lng": -85.0986
+      }
+    },
+    {
+      "name": "AR",
+      "location": {
+        "lat": 41.141663,
+        "lng": -85.0989
+      }
+    },
+    {
+      "name": "BB",
+      "location": {
+        "lat": 41.141645,
+        "lng": -85.099591
+      }
+    },
+    {
+      "name": "BR",
+      "location": {
+        "lat": 41.141621,
+        "lng": -85.099398
+      }
+    },
+    {
+      "name": "CB",
+      "location": {
+        "lat": 41.141026,
+        "lng": -85.098399
+      }
+    },
+    {
+      "name": "CR",
+      "location": {
+        "lat": 41.141187,
+        "lng": -85.098724
+      }
+    },
+    {
+      "name": "DB",
+      "location": {
+        "lat": 41.141104,
+        "lng": -85.100267
+      }
+    },
+    {
+      "name": "DR",
+      "location": {
+        "lat": 41.141157,
+        "lng": -85.100029
+      }
+    },
+    {
+      "name": "EB",
+      "location": {
+        "lat": 41.141114,
+        "lng": -85.099483
+      }
+    },
+    {
+      "name": "ER",
+      "location": {
+        "lat": 41.14099,
+        "lng": -85.099052
+      }
+    },
+    {
+      "name": "FB",
+      "location": {
+        "lat": 41.140789,
+        "lng": -85.098256
+      }
+    },
+    {
+      "name": "FR",
+      "location": {
+        "lat": 41.14084,
+        "lng": -85.098162
+      }
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 41.143428,
+        "lng": -85.096947
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 41.143789,
+        "lng": -85.097126
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 41.143336,
+        "lng": -85.09724
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 41.142565,
+        "lng": -85.097393
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 41.143056,
+        "lng": -85.097908
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 41.14236,
+        "lng": -85.098287
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 41.142317,
+        "lng": -85.099575
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 41.141794,
+        "lng": -85.098585
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 41.142333,
+        "lng": -85.097388
+      }
+    },
+    {
+      "name": "10",
+      "location": {
+        "lat": 41.143516,
+        "lng": -85.096369
+      }
+    },
+    {
+      "name": "11",
+      "location": {
+        "lat": 41.14263,
+        "lng": -85.095692
+      }
+    },
+    {
+      "name": "12",
+      "location": {
+        "lat": 41.141893,
+        "lng": -85.095073
+      }
+    },
+    {
+      "name": "13",
+      "location": {
+        "lat": 41.141324,
+        "lng": -85.094638
+      }
+    },
+    {
+      "name": "14",
+      "location": {
+        "lat": 41.140466,
+        "lng": -85.094117
+      }
+    },
+    {
+      "name": "15",
+      "location": {
+        "lat": 41.141262,
+        "lng": -85.094862
+      }
+    },
+    {
+      "name": "16",
+      "location": {
+        "lat": 41.141959,
+        "lng": -85.096911
+      }
+    },
+    {
+      "name": "17",
+      "location": {
+        "lat": 41.142211,
+        "lng": -85.095563
+      }
+    },
+    {
+      "name": "18",
+      "location": {
+        "lat": 41.142494,
+        "lng": -85.096513
+      }
+    },
+    {
+      "name": "A",
+      "location": {
+        "lat": 41.141769,
+        "lng": -85.099763
+      }
+    },
+    {
+      "name": "B",
+      "location": {
+        "lat": 41.141503,
+        "lng": -85.098562
+      }
+    },
+    {
+      "name": "C",
+      "location": {
+        "lat": 41.141581,
+        "lng": -85.099979
+      }
+    },
+    {
+      "name": "D",
+      "location": {
+        "lat": 41.140859,
+        "lng": -85.099598
+      }
+    },
+    {
+      "name": "E",
+      "location": {
+        "lat": 41.140947,
+        "lng": -85.098567
+      }
+    },
+    {
+      "name": "F",
+      "location": {
+        "lat": 41.141268,
+        "lng": -85.098177
+      }
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1B",
+      "basket": "1",
+      "par": 3,
+      "distanceM": 92
+    },
+    {
+      "tee": "1R",
+      "basket": "1",
+      "par": 3,
+      "distanceM": 108
+    },
+    {
+      "tee": "2B",
+      "basket": "2",
+      "par": 3,
+      "distanceM": 83
+    },
+    {
+      "tee": "2R",
+      "basket": "2",
+      "par": 3,
+      "distanceM": 67
+    },
+    {
+      "tee": "3B",
+      "basket": "3",
+      "par": 3,
+      "distanceM": 91
+    },
+    {
+      "tee": "3R",
+      "basket": "3",
+      "par": 3,
+      "distanceM": 76
+    },
+    {
+      "tee": "4B",
+      "basket": "4",
+      "par": 3,
+      "distanceM": 105
+    },
+    {
+      "tee": "4R",
+      "basket": "4",
+      "par": 3,
+      "distanceM": 98
+    },
+    {
+      "tee": "5B",
+      "basket": "5",
+      "par": 3,
+      "distanceM": 105
+    },
+    {
+      "tee": "5R",
+      "basket": "5",
+      "par": 3,
+      "distanceM": 85
+    },
+    {
+      "tee": "6B",
+      "basket": "6",
+      "par": 3,
+      "distanceM": 87
+    },
+    {
+      "tee": "6R",
+      "basket": "6",
+      "par": 3,
+      "distanceM": 75
+    },
+    {
+      "tee": "7B",
+      "basket": "7",
+      "par": 3,
+      "distanceM": 89,
+      "line": [
+        [
+          -85.099359,
+          41.142482
+        ]
+      ]
+    },
+    {
+      "tee": "7R",
+      "basket": "7",
+      "par": 3,
+      "distanceM": 73,
+      "line": [
+        [
+          -85.099328,
+          41.142509
+        ]
+      ]
+    },
+    {
+      "tee": "8B",
+      "basket": "8",
+      "par": 3,
+      "distanceM": 78
+    },
+    {
+      "tee": "8R",
+      "basket": "8",
+      "par": 3,
+      "distanceM": 70,
+      "line": [
+        [
+          -85.098518,
+          41.142143
+        ],
+        [
+          -85.098507,
+          41.141971
+        ]
+      ]
+    },
+    {
+      "tee": "9B",
+      "basket": "9",
+      "par": 3,
+      "distanceM": 84
+    },
+    {
+      "tee": "9R",
+      "basket": "9",
+      "par": 3,
+      "distanceM": 66
+    },
+    {
+      "tee": "10B",
+      "basket": "10",
+      "par": 4,
+      "distanceM": 186
+    },
+    {
+      "tee": "10R",
+      "basket": "10",
+      "par": 3,
+      "distanceM": 116
+    },
+    {
+      "tee": "11B",
+      "basket": "11",
+      "par": 3,
+      "distanceM": 81
+    },
+    {
+      "tee": "11R",
+      "basket": "11",
+      "par": 3,
+      "distanceM": 87
+    },
+    {
+      "tee": "12B",
+      "basket": "12",
+      "par": 3,
+      "distanceM": 70
+    },
+    {
+      "tee": "12R",
+      "basket": "12",
+      "par": 3,
+      "distanceM": 80
+    },
+    {
+      "tee": "13B",
+      "basket": "13",
+      "par": 3,
+      "distanceM": 110
+    },
+    {
+      "tee": "13R",
+      "basket": "13",
+      "par": 3,
+      "distanceM": 82
+    },
+    {
+      "tee": "14B",
+      "basket": "14",
+      "par": 3,
+      "distanceM": 98
+    },
+    {
+      "tee": "14R",
+      "basket": "14",
+      "par": 3,
+      "distanceM": 91
+    },
+    {
+      "tee": "15B",
+      "basket": "15",
+      "par": 3,
+      "distanceM": 95
+    },
+    {
+      "tee": "15R",
+      "basket": "15",
+      "par": 3,
+      "distanceM": 123
+    },
+    {
+      "tee": "16B",
+      "basket": "16",
+      "par": 4,
+      "distanceM": 208
+    },
+    {
+      "tee": "16R",
+      "basket": "16",
+      "par": 3,
+      "distanceM": 115
+    },
+    {
+      "tee": "17B",
+      "basket": "17",
+      "par": 4,
+      "distanceM": 160
+    },
+    {
+      "tee": "17R",
+      "basket": "17",
+      "par": 3,
+      "distanceM": 92
+    },
+    {
+      "tee": "18B",
+      "basket": "18",
+      "par": 3,
+      "distanceM": 81
+    },
+    {
+      "tee": "18R",
+      "basket": "18",
+      "par": 3,
+      "distanceM": 76
+    },
+    {
+      "tee": "AB",
+      "basket": "A",
+      "par": 3,
+      "distanceM": 98
+    },
+    {
+      "tee": "AR",
+      "basket": "A",
+      "par": 3,
+      "distanceM": 73
+    },
+    {
+      "tee": "BB",
+      "basket": "B",
+      "par": 3,
+      "distanceM": 88
+    },
+    {
+      "tee": "BR",
+      "basket": "B",
+      "par": 3,
+      "distanceM": 71
+    },
+    {
+      "tee": "CB",
+      "basket": "C",
+      "par": 3,
+      "distanceM": 146
+    },
+    {
+      "tee": "CR",
+      "basket": "C",
+      "par": 3,
+      "distanceM": 114
+    },
+    {
+      "tee": "DB",
+      "basket": "D",
+      "par": 3,
+      "distanceM": 62
+    },
+    {
+      "tee": "DR",
+      "basket": "D",
+      "par": 3,
+      "distanceM": 49
+    },
+    {
+      "tee": "EB",
+      "basket": "E",
+      "par": 3,
+      "distanceM": 79
+    },
+    {
+      "tee": "ER",
+      "basket": "E",
+      "par": 3,
+      "distanceM": 41
+    },
+    {
+      "tee": "FB",
+      "basket": "F",
+      "par": 3,
+      "distanceM": 54
+    },
+    {
+      "tee": "FR",
+      "basket": "F",
+      "par": 3,
+      "distanceM": 48
+    }
+  ],
+  "layouts": [
+    {
+      "name": "18 Blue",
+      "primary": false,
+      "holes": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35
+      ]
+    },
+    {
+      "name": "18 Red",
+      "primary": true,
+      "holes": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36
+      ]
+    },
+    {
+      "name": "24 Blue",
+      "primary": false,
+      "holes": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        37,
+        39,
+        41,
+        43,
+        45,
+        47,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35
+      ]
+    },
+    {
+      "name": "24 Red",
+      "primary": false,
+      "holes": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36
+      ]
+    },
+    {
+      "name": "Lettered Blue",
+      "primary": false,
+      "holes": [
+        37,
+        39,
+        41,
+        43,
+        45,
+        47
+      ]
+    },
+    {
+      "name": "Lettered Red",
+      "primary": false,
+      "holes": [
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ]
+    }
+  ],
+  "mandos": [
+    {
+      "holes": [
+        9,
+        10
+      ],
+      "location": {
+        "lat": 41.142401,
+        "lng": -85.09789
+      },
+      "pass": "right",
+      "bearingDeg": 6
+    },
+    {
+      "holes": [
+        25,
+        26
+      ],
+      "location": {
+        "lat": 41.141562,
+        "lng": -85.095295
+      },
+      "pass": "right",
+      "bearingDeg": 128
+    }
+  ],
+  "obAreas": [
+    {
+      "mode": "ob",
+      "allHoles": true,
+      "area": [
+        [
+          [
+            -85.096574,
+            41.144019
+          ],
+          [
+            -85.095853,
+            41.143102
+          ],
+          [
+            -85.09557,
+            41.142774
+          ],
+          [
+            -85.095142,
+            41.142125
+          ],
+          [
+            -85.094954,
+            41.141803
+          ],
+          [
+            -85.094768,
+            41.141568
+          ],
+          [
+            -85.093999,
+            41.140877
+          ],
+          [
+            -85.093779,
+            41.140675
+          ],
+          [
+            -85.093811,
+            41.140638
+          ],
+          [
+            -85.093775,
+            41.140604
+          ],
+          [
+            -85.093827,
+            41.140535
+          ],
+          [
+            -85.09404,
+            41.140335
+          ],
+          [
+            -85.094132,
+            41.140325
+          ],
+          [
+            -85.094255,
+            41.140196
+          ],
+          [
+            -85.0945,
+            41.140001
+          ],
+          [
+            -85.0941,
+            41.140105
+          ],
+          [
+            -85.093468,
+            41.140665
+          ],
+          [
+            -85.093408,
+            41.141031
+          ],
+          [
+            -85.095055,
+            41.142578
+          ],
+          [
+            -85.095706,
+            41.143675
+          ],
+          [
+            -85.095961,
+            41.143964
+          ],
+          [
+            -85.096269,
+            41.144209
+          ],
+          [
+            -85.096574,
+            41.144019
+          ]
+        ]
+      ]
+    }
+  ]
+}

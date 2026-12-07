@@ -9,82 +9,160 @@
     "lng": 25.770398
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-22T09:05:56Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-06T17:02:22Z",
   "metadata": {
     "free_to_play": true,
     "website": "https://www.discgolfpark.com/course/ahtiala-discgolfpark/"
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 61.006663,
+        "lng": 25.770314
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 61.007077,
+        "lng": 25.770422
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 61.007958,
+        "lng": 25.770116
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 61.007546,
+        "lng": 25.769186
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 61.007176,
+        "lng": 25.76942
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 61.006734,
+        "lng": 25.768993
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 61.007315,
+        "lng": 25.769821
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 61.007575,
+        "lng": 25.77018
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 61.007451,
+        "lng": 25.76958
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 61.007105,
+        "lng": 25.768681
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 61.0067,
+        "lng": 25.76803
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 61.006727,
+        "lng": 25.769924
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 77,
+      "line": [
+        [
+          25.770036,
+          61.007079
+        ]
+      ]
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 57,
+      "line": [
+        [
+          25.770316,
+          61.007416
+        ]
+      ]
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 63,
+      "line": [
+        [
+          25.769905,
+          61.007547
+        ]
+      ]
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 3,
+      "distanceM": 56,
+      "line": [
+        [
+          25.769003,
+          61.007276
+        ]
+      ]
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 92
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 50
     }
   ],
   "layouts": [

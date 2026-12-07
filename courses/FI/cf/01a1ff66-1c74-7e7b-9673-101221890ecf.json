@@ -9,115 +9,196 @@
     "lng": 28.7561
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-21T18:37:24Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-02T16:09:29Z",
   "metadata": {
     "free_to_play": true,
     "website": "https://www.imatra.fi/toimipaikat/mikonpuiston-frisbeegolfrata"
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 61.169013,
+        "lng": 28.756136
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 61.168787,
+        "lng": 28.754933
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 61.168791,
+        "lng": 28.75393
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 61.16949,
+        "lng": 28.754311
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 61.168607,
+        "lng": 28.752492
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 61.167071,
+        "lng": 28.752744
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 61.167498,
+        "lng": 28.754058
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 61.167529,
+        "lng": 28.752481
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 61.16809,
+        "lng": 28.752953
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 61.168721,
+        "lng": 28.755428
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 61.168847,
+        "lng": 28.754101
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 61.169161,
+        "lng": 28.754606
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 61.169096,
+        "lng": 28.753345
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 61.167961,
+        "lng": 28.752218
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 61.16727,
+        "lng": 28.754869
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 61.16743,
+        "lng": 28.752932
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 61.168434,
+        "lng": 28.752905
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 61.167505,
+        "lng": 28.754869
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 50
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 45
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 55
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 3,
+      "distanceM": 68
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 73
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 116
     },
     {
       "tee": "7",
       "basket": "7",
-      "par": 3
+      "par": 3,
+      "distanceM": 61
     },
     {
       "tee": "8",
       "basket": "8",
-      "par": 3
+      "par": 3,
+      "distanceM": 103
     },
     {
       "tee": "9",
       "basket": "9",
-      "par": 3
+      "par": 3,
+      "distanceM": 122
     }
   ],
   "layouts": [

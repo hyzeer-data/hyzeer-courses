@@ -9,115 +9,196 @@
     "lng": 24.551547
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-21T21:54:55Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-02T16:03:29Z",
   "metadata": {
     "free_to_play": true,
     "website": "https://www.discgolfpark.com/course/majvik-discgolfpark/"
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 60.165999,
+        "lng": 24.554559
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 60.165247,
+        "lng": 24.55378
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 60.165174,
+        "lng": 24.552509
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 60.164955,
+        "lng": 24.552468
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 60.164292,
+        "lng": 24.552795
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 60.164206,
+        "lng": 24.552332
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 60.163917,
+        "lng": 24.551458
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 60.164458,
+        "lng": 24.550776
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 60.165035,
+        "lng": 24.552746
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 60.165496,
+        "lng": 24.554316
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 60.164943,
+        "lng": 24.55289
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 60.165087,
+        "lng": 24.55184
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 60.164564,
+        "lng": 24.552621
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 60.164384,
+        "lng": 24.551895
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 60.164385,
+        "lng": 24.551171
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 60.164249,
+        "lng": 24.550396
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 60.164801,
+        "lng": 24.551656
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 60.165323,
+        "lng": 24.553398
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 58
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 60
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 38
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 3,
+      "distanceM": 44
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 51
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 67
     },
     {
       "tee": "7",
       "basket": "7",
-      "par": 3
+      "par": 3,
+      "distanceM": 69
     },
     {
       "tee": "8",
       "basket": "8",
-      "par": 3
+      "par": 3,
+      "distanceM": 62
     },
     {
       "tee": "9",
       "basket": "9",
-      "par": 3
+      "par": 3,
+      "distanceM": 48
     }
   ],
   "layouts": [
