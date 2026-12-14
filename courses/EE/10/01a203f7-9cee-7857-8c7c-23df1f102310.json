@@ -9,115 +9,202 @@
     "lng": 24.237501
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-22T15:54:48Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-08T22:43:03Z",
   "metadata": {
     "free_to_play": true,
     "website": "https://www.laspa.ee/activities-laulasmaa/"
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 59.375849,
+        "lng": 24.237382
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 59.376379,
+        "lng": 24.236767
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 59.376991,
+        "lng": 24.235369
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 59.376227,
+        "lng": 24.234469
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 59.375408,
+        "lng": 24.234767
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 59.373606,
+        "lng": 24.237618
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 59.37394,
+        "lng": 24.238192
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 59.373791,
+        "lng": 24.239521
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 59.37447,
+        "lng": 24.240146
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 59.376167,
+        "lng": 24.23679
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 59.376509,
+        "lng": 24.235824
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 59.376398,
+        "lng": 24.234087
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 59.375645,
+        "lng": 24.234499
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 59.374839,
+        "lng": 24.235583
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 59.373656,
+        "lng": 24.23843
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 59.37408,
+        "lng": 24.239454
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 59.37423,
+        "lng": 24.240278
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 59.374716,
+        "lng": 24.23921
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 49
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 55
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 98
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 3,
+      "distanceM": 65
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 78
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 46
     },
     {
       "tee": "7",
       "basket": "7",
-      "par": 3
+      "par": 3,
+      "distanceM": 73
     },
     {
       "tee": "8",
       "basket": "8",
-      "par": 3
+      "par": 3,
+      "distanceM": 65
     },
     {
       "tee": "9",
       "basket": "9",
-      "par": 3
+      "par": 3,
+      "distanceM": 60,
+      "line": [
+        [
+          24.239442,
+          59.374697
+        ]
+      ]
     }
   ],
   "layouts": [

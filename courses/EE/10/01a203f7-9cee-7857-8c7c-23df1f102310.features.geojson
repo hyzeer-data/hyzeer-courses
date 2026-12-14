@@ -1,0 +1,2293 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "01a257b7-9722-7c5f-97db-e83837444229",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.236197,
+              59.374892
+            ],
+            [
+              24.236567,
+              59.374591
+            ],
+            [
+              24.237061,
+              59.374724
+            ],
+            [
+              24.236966,
+              59.374807
+            ],
+            [
+              24.236723,
+              59.374731
+            ],
+            [
+              24.236423,
+              59.374957
+            ],
+            [
+              24.236197,
+              59.374892
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "building"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257b7-ce5f-7ef3-9bf4-81740e1e4ecb",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.237198,
+              59.375211
+            ],
+            [
+              24.237589,
+              59.374893
+            ],
+            [
+              24.238159,
+              59.375063
+            ],
+            [
+              24.237913,
+              59.375267
+            ],
+            [
+              24.237746,
+              59.375211
+            ],
+            [
+              24.237573,
+              59.375333
+            ],
+            [
+              24.237198,
+              59.375211
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "building"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257b8-3147-785f-a487-04c69411f2f8",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.237097,
+              59.374833
+            ],
+            [
+              24.237918,
+              59.374155
+            ],
+            [
+              24.238231,
+              59.374249
+            ],
+            [
+              24.237864,
+              59.374544
+            ],
+            [
+              24.23813,
+              59.37463
+            ],
+            [
+              24.237945,
+              59.374771
+            ],
+            [
+              24.237713,
+              59.374698
+            ],
+            [
+              24.237413,
+              59.374937
+            ],
+            [
+              24.237097,
+              59.374833
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "building"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257b8-df6c-7450-9614-d55304226d39",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.232235,
+              59.376786
+            ],
+            [
+              24.233297,
+              59.375704
+            ],
+            [
+              24.233544,
+              59.375064
+            ],
+            [
+              24.234263,
+              59.374605
+            ],
+            [
+              24.235024,
+              59.373676
+            ],
+            [
+              24.235129,
+              59.373382
+            ],
+            [
+              24.235391,
+              59.373031
+            ],
+            [
+              24.235711,
+              59.372517
+            ],
+            [
+              24.232632,
+              59.371964
+            ],
+            [
+              24.229171,
+              59.375657
+            ],
+            [
+              24.232235,
+              59.376786
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "water"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257b9-353c-7c0e-8a01-9b42cfa5e8cb",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.239254,
+            59.376714
+          ],
+          [
+            24.238404,
+            59.376264
+          ],
+          [
+            24.23765,
+            59.375854
+          ],
+          [
+            24.236222,
+            59.375597
+          ],
+          [
+            24.235807,
+            59.375475
+          ],
+          [
+            24.235796,
+            59.375331
+          ],
+          [
+            24.236048,
+            59.375066
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "road"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257b9-87c4-7930-b377-5e96be165d46",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.235269,
+              59.374271
+            ],
+            [
+              24.235376,
+              59.374171
+            ],
+            [
+              24.235494,
+              59.374205
+            ],
+            [
+              24.235387,
+              59.374304
+            ],
+            [
+              24.235269,
+              59.374271
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "building"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257b9-edde-7a55-ad74-7e82c70e3363",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.234391,
+              59.37644
+            ],
+            [
+              24.234477,
+              59.376339
+            ],
+            [
+              24.234829,
+              59.37641
+            ],
+            [
+              24.234743,
+              59.376512
+            ],
+            [
+              24.234391,
+              59.37644
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "building"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257ba-2a9d-79f4-837e-5c643ad11caf",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.234935,
+              59.376493
+            ],
+            [
+              24.235003,
+              59.376403
+            ],
+            [
+              24.235179,
+              59.376441
+            ],
+            [
+              24.235164,
+              59.376459
+            ],
+            [
+              24.235495,
+              59.376527
+            ],
+            [
+              24.235464,
+              59.376564
+            ],
+            [
+              24.235606,
+              59.376592
+            ],
+            [
+              24.235523,
+              59.376698
+            ],
+            [
+              24.235373,
+              59.376666
+            ],
+            [
+              24.235399,
+              59.376635
+            ],
+            [
+              24.235096,
+              59.37657
+            ],
+            [
+              24.235126,
+              59.376534
+            ],
+            [
+              24.234935,
+              59.376493
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "building"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257ba-c3b5-73e3-ba2e-0e571474ee99",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.23638,
+            59.37715
+          ],
+          [
+            24.236292,
+            59.376931
+          ],
+          [
+            24.235653,
+            59.376597
+          ],
+          [
+            24.235613,
+            59.376529
+          ],
+          [
+            24.235293,
+            59.376448
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "path",
+        "widthM": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257bb-5937-75b8-9abf-705605e86463",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.237764,
+            59.375881
+          ],
+          [
+            24.238669,
+            59.375411
+          ],
+          [
+            24.239199,
+            59.37517
+          ],
+          [
+            24.23974,
+            59.374941
+          ],
+          [
+            24.240296,
+            59.374566
+          ],
+          [
+            24.240159,
+            59.374397
+          ],
+          [
+            24.239477,
+            59.374307
+          ],
+          [
+            24.23895,
+            59.374188
+          ],
+          [
+            24.238418,
+            59.37405
+          ],
+          [
+            24.238066,
+            59.374056
+          ],
+          [
+            24.237783,
+            59.373972
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "path",
+        "widthM": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257bb-da79-79bd-a2ba-39e53cc311f9",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.235989,
+              59.375524
+            ],
+            [
+              24.236371,
+              59.3751
+            ],
+            [
+              24.23629,
+              59.375063
+            ],
+            [
+              24.236068,
+              59.37508
+            ],
+            [
+              24.236011,
+              59.375048
+            ],
+            [
+              24.236169,
+              59.374883
+            ],
+            [
+              24.236502,
+              59.374932
+            ],
+            [
+              24.236667,
+              59.374907
+            ],
+            [
+              24.236923,
+              59.374792
+            ],
+            [
+              24.237416,
+              59.37493
+            ],
+            [
+              24.237163,
+              59.375109
+            ],
+            [
+              24.236724,
+              59.375085
+            ],
+            [
+              24.236677,
+              59.37516
+            ],
+            [
+              24.236321,
+              59.375599
+            ],
+            [
+              24.235989,
+              59.375524
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "parking_area"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257bc-a9c9-775b-9646-df0bbe446227",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.234845,
+            59.376379
+          ],
+          [
+            24.234968,
+            59.376238
+          ],
+          [
+            24.235397,
+            59.376237
+          ],
+          [
+            24.235609,
+            59.376362
+          ],
+          [
+            24.235639,
+            59.376568
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "path",
+        "widthM": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257bd-38f0-7a44-ab07-c8e51855499f",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.235079,
+            59.376216
+          ],
+          [
+            24.234921,
+            59.376161
+          ],
+          [
+            24.234898,
+            59.376079
+          ],
+          [
+            24.235159,
+            59.375663
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "path",
+        "widthM": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257bf-1d03-7517-ad29-74b25dfe89b4",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.238031,
+              59.374854
+            ],
+            [
+              24.238226,
+              59.374777
+            ],
+            [
+              24.238301,
+              59.374826
+            ],
+            [
+              24.238275,
+              59.374837
+            ],
+            [
+              24.238435,
+              59.374936
+            ],
+            [
+              24.238305,
+              59.37499
+            ],
+            [
+              24.238143,
+              59.37489
+            ],
+            [
+              24.23811,
+              59.374902
+            ],
+            [
+              24.238031,
+              59.374854
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "building"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257c0-fcd5-7821-b57b-27a207b195d4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.237685,
+            59.375881
+          ],
+          [
+            24.236921,
+            59.376361
+          ],
+          [
+            24.236375,
+            59.37696
+          ],
+          [
+            24.236325,
+            59.376981
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "path"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257c2-4848-7baf-bcd2-64e3f16fa91d",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.238074,
+            59.376568
+          ],
+          [
+            24.237173,
+            59.376373
+          ],
+          [
+            24.236872,
+            59.376357
+          ],
+          [
+            24.236599,
+            59.37626
+          ],
+          [
+            24.236459,
+            59.376174
+          ],
+          [
+            24.235926,
+            59.376094
+          ],
+          [
+            24.235537,
+            59.376047
+          ],
+          [
+            24.235319,
+            59.375978
+          ],
+          [
+            24.235032,
+            59.375909
+          ],
+          [
+            24.234796,
+            59.375802
+          ],
+          [
+            24.234424,
+            59.375772
+          ],
+          [
+            24.234155,
+            59.375699
+          ],
+          [
+            24.233992,
+            59.375619
+          ],
+          [
+            24.233892,
+            59.375356
+          ],
+          [
+            24.233845,
+            59.37524
+          ],
+          [
+            24.233931,
+            59.375176
+          ],
+          [
+            24.233984,
+            59.375009
+          ],
+          [
+            24.234112,
+            59.37486
+          ],
+          [
+            24.234012,
+            59.374792
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "stream",
+        "widthM": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257c3-9853-7f34-87d0-d7462468fe92",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.235246,
+              59.377229
+            ],
+            [
+              24.235381,
+              59.377048
+            ],
+            [
+              24.23557,
+              59.377084
+            ],
+            [
+              24.235497,
+              59.377189
+            ],
+            [
+              24.235624,
+              59.377213
+            ],
+            [
+              24.235561,
+              59.37729
+            ],
+            [
+              24.235246,
+              59.377229
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "building"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257cc-37e4-727c-8e5d-9647eb3fa621",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.232486,
+              59.376074
+            ],
+            [
+              24.235046,
+              59.373146
+            ],
+            [
+              24.237307,
+              59.372934
+            ],
+            [
+              24.240728,
+              59.373792
+            ],
+            [
+              24.240872,
+              59.37472
+            ],
+            [
+              24.237785,
+              59.37608
+            ],
+            [
+              24.236723,
+              59.37701
+            ],
+            [
+              24.235289,
+              59.37729
+            ],
+            [
+              24.232938,
+              59.37662
+            ],
+            [
+              24.232486,
+              59.376074
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "map_area",
+        "color": "grass"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257cd-1666-730e-bee0-f4575bb6f44b",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.232484,
+              59.376074
+            ],
+            [
+              24.235046,
+              59.373146
+            ],
+            [
+              24.237301,
+              59.372935
+            ],
+            [
+              24.238261,
+              59.373174
+            ],
+            [
+              24.237678,
+              59.374025
+            ],
+            [
+              24.236357,
+              59.374139
+            ],
+            [
+              24.235974,
+              59.374644
+            ],
+            [
+              24.235439,
+              59.374653
+            ],
+            [
+              24.235008,
+              59.375015
+            ],
+            [
+              24.234236,
+              59.374994
+            ],
+            [
+              24.233923,
+              59.375127
+            ],
+            [
+              24.233719,
+              59.375442
+            ],
+            [
+              24.233566,
+              59.37553
+            ],
+            [
+              24.233534,
+              59.375712
+            ],
+            [
+              24.232842,
+              59.376504
+            ],
+            [
+              24.232484,
+              59.376074
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "map_area",
+        "color": "sand"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d0-5c96-7036-8a67-33946ea4912f",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.241214,
+              59.374809
+            ],
+            [
+              24.24132,
+              59.373495
+            ],
+            [
+              24.236723,
+              59.372753
+            ],
+            [
+              24.236669,
+              59.37363
+            ],
+            [
+              24.238182,
+              59.374129
+            ],
+            [
+              24.237786,
+              59.374547
+            ],
+            [
+              24.238577,
+              59.374914
+            ],
+            [
+              24.23806,
+              59.375356
+            ],
+            [
+              24.237333,
+              59.375764
+            ],
+            [
+              24.237697,
+              59.375868
+            ],
+            [
+              24.238172,
+              59.376112
+            ],
+            [
+              24.241214,
+              59.374809
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "woods"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d0-f2e9-7017-b8c1-19ff8d4d177a",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.232915,
+              59.376646
+            ],
+            [
+              24.233732,
+              59.375898
+            ],
+            [
+              24.234053,
+              59.375537
+            ],
+            [
+              24.234461,
+              59.375009
+            ],
+            [
+              24.235051,
+              59.375015
+            ],
+            [
+              24.235486,
+              59.37466
+            ],
+            [
+              24.236258,
+              59.374796
+            ],
+            [
+              24.235914,
+              59.375194
+            ],
+            [
+              24.23578,
+              59.375384
+            ],
+            [
+              24.235834,
+              59.375494
+            ],
+            [
+              24.236552,
+              59.375657
+            ],
+            [
+              24.237349,
+              59.375785
+            ],
+            [
+              24.237697,
+              59.37587
+            ],
+            [
+              24.237987,
+              59.375998
+            ],
+            [
+              24.236166,
+              59.377562
+            ],
+            [
+              24.232915,
+              59.376646
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "woods"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-734a-71b1-bda2-a192d4153299",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236971,
+          59.375443
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-80c9-7c02-acec-31d67839808c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236808,
+          59.375294
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-82b2-7ca4-80df-6f57212fd4e7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236716,
+          59.375523
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-83cb-7134-9000-6af1bd1ec015",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236792,
+          59.37561
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-84c7-7236-bc2d-7245a12f4b6d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237124,
+          59.375634
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-865e-740e-815e-2addbd94b328",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237444,
+          59.375616
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-8783-7597-9b1a-a044f2ef2366",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237814,
+          59.37548
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-88c6-79a7-b4eb-8e25c9b4f25f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236592,
+          59.375502
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-8c58-7829-a068-5807001b8ddc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237372,
+          59.375703
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-968b-7dbf-8811-0347f5d12cdd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235983,
+          59.375423
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-984b-7005-9368-f3563defadc7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236098,
+          59.375271
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-9a11-7a65-a713-23db67960bb1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236292,
+          59.37511
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-9ffe-7e55-9e76-53386e0708b6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.23495,
+          59.37479
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-a1e2-7400-b065-11039c8e342f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.234715,
+          59.374932
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 18.2,
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-accb-778c-af33-4a1c078fe76b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.234647,
+          59.374747
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-aee3-76e6-8138-e8c54097ccae",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235069,
+          59.374584
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-b15f-78c9-900d-26c6dd769404",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235462,
+          59.374471
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-b403-7924-b4ab-3d6451b6ac81",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235574,
+          59.374255
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-b53f-74f7-878a-09f00f4c9989",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235786,
+          59.374178
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-b677-7ba4-bfa6-f284d07eec7e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235917,
+          59.374327
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-b787-7a64-ae95-b0cc4245a753",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235834,
+          59.374413
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-b9a3-7d5e-b630-67218a198ebc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.23575,
+          59.374299
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-bc74-7590-968e-de9cc28d2962",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236082,
+          59.374178
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-c200-706a-b1e1-1c89bab98a48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236371,
+          59.373913
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-c510-7a66-a43f-a2ba93e4ee18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.23557,
+          59.373872
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-c6a7-79d3-9983-fd3252fecc70",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235782,
+          59.373845
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-c8ca-7bbf-89db-bd8492c3c1bd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235676,
+          59.373711
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-ca11-768f-bc07-ee74e843c49b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235958,
+          59.37363
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-cc41-7e83-92da-c0b4706183fe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235768,
+          59.373548
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-cdad-7068-8cb6-7a211a7e5d71",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235859,
+          59.373339
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-d716-7c6e-80aa-f7f8d3d3c5fe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.23662,
+          59.373678
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-d924-7cff-b033-fa076395e256",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236594,
+          59.373487
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-db14-714c-b6d3-c88c4eb2d1a8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.23659,
+          59.373209
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-dce8-7b67-b1f7-c716ef2289b4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236624,
+          59.373074
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-e013-7812-9284-46088a3bb08d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236119,
+          59.373514
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-e18f-7e73-a7cb-a748952ddf8d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236332,
+          59.373346
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-e3c0-7628-8fe2-e965e208a2a1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236199,
+          59.373671
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-e5cd-7e38-99cc-52809e967460",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237011,
+          59.373895
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-e750-7a0c-b897-e70c8e993363",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236897,
+          59.373785
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-e920-7d0d-af09-4f4b94ab79e7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237424,
+          59.373968
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-eb4d-7902-ba03-21b29d43c40d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237075,
+          59.374059
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-ecd1-7bbc-aaa8-bbccd61b820e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236726,
+          59.374096
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-eec1-713e-b7b5-1fe5d0250409",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236624,
+          59.374022
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-f162-71c0-952d-326ee0e88178",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236301,
+          59.374136
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-f3be-7f96-a445-a53f54552e40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236173,
+          59.374372
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-f665-79da-91ba-fd033847f552",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.23607,
+          59.374482
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-fb21-7844-8ab1-f145ff1293e5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.23505,
+          59.374695
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d1-fd85-73a9-ae2c-7927e0f30492",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.234962,
+          59.374517
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-074b-779b-af6e-01322cf35907",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.233802,
+          59.375613
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-08bf-7323-9351-77eeace9e5d3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.23376,
+          59.375823
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-0bac-7456-8c56-3e6d96df1dcd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.233335,
+          59.375959
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-0e0c-7eea-b339-2439d9eb5ba1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.233271,
+          59.376121
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-1030-74b3-9ed6-68d6c063040a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.233221,
+          59.376347
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-1120-7d5b-b8f3-0b38172055bd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.233047,
+          59.376445
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-1690-71e7-8253-6353cd88399e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.232967,
+          59.376587
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-2a8a-7572-aaa9-fd20f3fb2bd7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237119,
+          59.374217
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-2b75-7ec5-aaf0-dd1ce405c539",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236754,
+          59.374293
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-2c42-729d-a23e-a9e85fc872ee",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236551,
+          59.374255
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-2d0a-7c27-9fce-368e5df0e5e7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236435,
+          59.374243
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-2dbf-70fe-b745-96acdb5bead2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236215,
+          59.3745
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-2e8b-7496-85d0-e88165f97a2e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236248,
+          59.374626
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-2f80-7938-9759-9e668cad4ca5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236113,
+          59.374683
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-3062-7355-a97e-172a074a350b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236859,
+          59.374397
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-3214-7d00-8448-4a9c7ac34e52",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237103,
+          59.374619
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-32ff-7324-a4f1-59c35cb2183a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237103,
+          59.374483
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-33df-72ec-a6cb-671e623cd41f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237382,
+          59.374227
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-34d3-72f7-baf2-4173614ea777",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237299,
+          59.374069
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-35f0-716b-849f-0bedfba13e6a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237173,
+          59.374067
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-36ed-7a3e-b18b-0c02b1d0656f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236446,
+          59.374255
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 21.2,
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-40e8-7877-9e34-e3958c9fd5f9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236438,
+          59.374485
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 21.2,
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-41d4-7c46-b907-bf5b70c37d58",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236577,
+          59.374407
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 21.2,
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-42d0-7a55-9335-fee7ba97e566",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236891,
+          59.374298
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 21.2,
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-445c-7eab-b58c-1e56e4d85c22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237269,
+          59.374207
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 21.2,
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-576d-79e2-be7a-570b5cec991e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237212,
+          59.374355
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 21.2,
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-6a99-7190-9c9f-3735cce7d06a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237419,
+          59.375493
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 21.2,
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-7687-7103-918d-d28deec8ad82",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237947,
+          59.374932
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 12.3,
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-7fa8-7947-9cc0-c4753c48d74f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.237898,
+          59.375438
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 21.2,
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-a0d4-7f47-89c9-3b1f469ff265",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.23478,
+          59.374817
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 21.2,
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-c135-7f4d-9bb4-b3bc8e094519",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.235834,
+          59.373375
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 21.2,
+        "treeType": "acacia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "01a257d2-c707-7e5c-85aa-0dc4c419a480",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.236108,
+          59.373154
+        ]
+      },
+      "properties": {
+        "kind": "tree",
+        "widthM": 21.2,
+        "treeType": "acacia"
+      }
+    }
+  ]
+}

@@ -9,8 +9,8 @@
     "lng": 13.989228
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-21T14:41:32Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-09T23:14:28Z",
   "metadata": {
     "free_to_play": true,
     "parking": true,
@@ -18,74 +18,128 @@
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 48.157183,
+        "lng": 13.989496
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 48.15705,
+        "lng": 13.988785
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 48.157253,
+        "lng": 13.988381
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 48.158117,
+        "lng": 13.989362
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 48.158107,
+        "lng": 13.989548
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 48.157552,
+        "lng": 13.990198
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 48.157058,
+        "lng": 13.988845
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 48.156933,
+        "lng": 13.988
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 48.157716,
+        "lng": 13.989128
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 48.158722,
+        "lng": 13.989826
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 48.157584,
+        "lng": 13.99021
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 48.157204,
+        "lng": 13.989588
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 50
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 60
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 76
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 3,
+      "distanceM": 76
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 76
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 60
     }
   ],
   "layouts": [

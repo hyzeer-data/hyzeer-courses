@@ -9,115 +9,208 @@
     "lng": 15.909117
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-22T11:34:11Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-07T22:28:08Z",
   "metadata": {
     "free_to_play": true,
     "website": "https://www.discgolfpark.com/course/discgolfpark-hrochuv-tynec/"
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 49.957686,
+        "lng": 15.90946
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 49.956975,
+        "lng": 15.910175
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 49.95619,
+        "lng": 15.910449
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 49.956496,
+        "lng": 15.909343
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 49.95493,
+        "lng": 15.910158
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 49.955047,
+        "lng": 15.91116
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 49.955417,
+        "lng": 15.911222
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 49.956185,
+        "lng": 15.911065
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 49.957449,
+        "lng": 15.910916
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 49.957237,
+        "lng": 15.909893
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 49.956395,
+        "lng": 15.910336
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 49.956521,
+        "lng": 15.909492
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 49.955371,
+        "lng": 15.910403
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 49.955213,
+        "lng": 15.910903
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 49.955441,
+        "lng": 15.910997
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 49.955791,
+        "lng": 15.910934
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 49.957325,
+        "lng": 15.910558
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 49.957715,
+        "lng": 15.909967
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 59
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 66
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 78,
+      "line": [
+        [
+          15.90996,
+          49.956263
+        ]
+      ]
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 3,
+      "distanceM": 146
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 62,
+      "line": [
+        [
+          15.910809,
+          49.955103
+        ]
+      ]
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 45
     },
     {
       "tee": "7",
       "basket": "7",
-      "par": 3
+      "par": 3,
+      "distanceM": 46
     },
     {
       "tee": "8",
       "basket": "8",
-      "par": 3
+      "par": 3,
+      "distanceM": 132
     },
     {
       "tee": "9",
       "basket": "9",
-      "par": 3
+      "par": 3,
+      "distanceM": 74
     }
   ],
   "layouts": [
@@ -138,5 +231,54 @@
     }
   ],
   "mandos": [],
-  "obAreas": []
+  "obAreas": [
+    {
+      "mode": "ob",
+      "allHoles": true,
+      "area": [
+        [
+          [
+            15.911355,
+            49.957155
+          ],
+          [
+            15.911123,
+            49.957176
+          ],
+          [
+            15.911073,
+            49.957421
+          ],
+          [
+            15.910714,
+            49.957593
+          ],
+          [
+            15.910333,
+            49.958047
+          ],
+          [
+            15.910099,
+            49.957977
+          ],
+          [
+            15.909991,
+            49.958121
+          ],
+          [
+            15.910732,
+            49.95822
+          ],
+          [
+            15.911563,
+            49.957566
+          ],
+          [
+            15.911355,
+            49.957155
+          ]
+        ]
+      ]
+    }
+  ]
 }

@@ -1,0 +1,228 @@
+{
+  "id": "01a2522b-c8da-7547-88dc-684b14784e1a",
+  "url": "https://hyzeer.com/courses/01a2522b-c8da-7547-88dc-684b14784e1a",
+  "name": "Bob Arnold Northside Park",
+  "description": "Smaller park course that is suited for beginners.",
+  "countryCode": "US",
+  "locality": "Fort Wayne",
+  "location": {
+    "lat": 41.09861,
+    "lng": -85.129344
+  },
+  "status": "active",
+  "version": 2,
+  "lastChangedAt": "2026-12-07T20:31:14Z",
+  "metadata": {
+    "dogs_allowed": true,
+    "drinking_water": false,
+    "free_to_play": true,
+    "parking": true,
+    "toilet": false,
+    "website": "https://www.cityoffortwayne.in.gov/Facilities/Facility/Details/Bob-Arnold-Park-aka-Northside-Park-41"
+  },
+  "tees": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 41.098197,
+        "lng": -85.130034
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 41.097797,
+        "lng": -85.130636
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 41.099129,
+        "lng": -85.129162
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 41.099557,
+        "lng": -85.129436
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 41.100178,
+        "lng": -85.129937
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 41.099236,
+        "lng": -85.128137
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 41.099274,
+        "lng": -85.126597
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 41.099657,
+        "lng": -85.125392
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 41.09914,
+        "lng": -85.128475
+      }
+    }
+  ],
+  "baskets": [
+    {
+      "name": "1",
+      "location": {
+        "lat": 41.097968,
+        "lng": -85.130555
+      }
+    },
+    {
+      "name": "2",
+      "location": {
+        "lat": 41.09759,
+        "lng": -85.130087
+      }
+    },
+    {
+      "name": "3",
+      "location": {
+        "lat": 41.099378,
+        "lng": -85.129967
+      }
+    },
+    {
+      "name": "4",
+      "location": {
+        "lat": 41.100202,
+        "lng": -85.129786
+      }
+    },
+    {
+      "name": "5",
+      "location": {
+        "lat": 41.099118,
+        "lng": -85.130293
+      }
+    },
+    {
+      "name": "6",
+      "location": {
+        "lat": 41.099286,
+        "lng": -85.127209
+      }
+    },
+    {
+      "name": "7",
+      "location": {
+        "lat": 41.099409,
+        "lng": -85.125624
+      }
+    },
+    {
+      "name": "8",
+      "location": {
+        "lat": 41.099477,
+        "lng": -85.126118
+      }
+    },
+    {
+      "name": "9",
+      "location": {
+        "lat": 41.098658,
+        "lng": -85.128728
+      }
+    }
+  ],
+  "holes": [
+    {
+      "tee": "1",
+      "basket": "1",
+      "par": 3,
+      "distanceM": 51
+    },
+    {
+      "tee": "2",
+      "basket": "2",
+      "par": 3,
+      "distanceM": 51
+    },
+    {
+      "tee": "3",
+      "basket": "3",
+      "par": 3,
+      "distanceM": 73
+    },
+    {
+      "tee": "4",
+      "basket": "4",
+      "par": 3,
+      "distanceM": 78
+    },
+    {
+      "tee": "5",
+      "basket": "5",
+      "par": 3,
+      "distanceM": 122
+    },
+    {
+      "tee": "6",
+      "basket": "6",
+      "par": 3,
+      "distanceM": 78
+    },
+    {
+      "tee": "7",
+      "basket": "7",
+      "par": 3,
+      "distanceM": 83
+    },
+    {
+      "tee": "8",
+      "basket": "8",
+      "par": 3,
+      "distanceM": 64
+    },
+    {
+      "tee": "9",
+      "basket": "9",
+      "par": 3,
+      "distanceM": 58
+    }
+  ],
+  "layouts": [
+    {
+      "name": "Main",
+      "primary": true,
+      "holes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "mandos": [],
+  "obAreas": []
+}

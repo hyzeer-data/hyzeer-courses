@@ -9,41 +9,77 @@
     "lng": -0.901443
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-22T16:01:17Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-07T13:12:45Z",
   "metadata": {
     "free_to_play": true,
     "website": "https://www.discgolfpark.com/de/course/discgolfpark-parque-del-agua/"
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 41.672633,
+        "lng": -0.901521
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 41.673729,
+        "lng": -0.900941
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 41.674422,
+        "lng": -0.90053
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 41.675531,
+        "lng": -0.89978
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 41.673824,
+        "lng": -0.902017
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 41.673729,
+        "lng": -0.901325
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 41.673198,
+        "lng": -0.901249
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 41.674091,
+        "lng": -0.901238
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 41.675202,
+        "lng": -0.900912
+      }
     },
     {
       "name": "4"
@@ -59,17 +95,50 @@
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 67,
+      "line": [
+        [
+          -0.901468,
+          41.672823
+        ],
+        [
+          -0.901422,
+          41.672987
+        ],
+        [
+          -0.901339,
+          41.673133
+        ]
+      ]
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 47
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 92,
+      "line": [
+        [
+          -0.900662,
+          41.674611
+        ],
+        [
+          -0.900766,
+          41.674805
+        ]
+      ]
+    },
+    {
+      "tee": "4",
+      "basket": "3",
+      "par": 3,
+      "distanceM": 101
     },
     {
       "tee": "4",
@@ -78,8 +147,26 @@
     },
     {
       "tee": "5",
+      "basket": "2",
+      "par": 3,
+      "distanceM": 71
+    },
+    {
+      "tee": "5",
       "basket": "5",
       "par": 3
+    },
+    {
+      "tee": "6",
+      "basket": "1",
+      "par": 3,
+      "distanceM": 59,
+      "line": [
+        [
+          -0.901253,
+          41.673476
+        ]
+      ]
     },
     {
       "tee": "6",
@@ -95,9 +182,9 @@
         1,
         2,
         3,
-        4,
         5,
-        6
+        7,
+        9
       ]
     }
   ],

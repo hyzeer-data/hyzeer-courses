@@ -5,118 +5,199 @@
   "countryCode": "CZ",
   "locality": "Lovosice",
   "location": {
-    "lat": 50.514381,
-    "lng": 14.0522
+    "lat": 50.516633,
+    "lng": 14.0516
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-21T18:04:30Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-07T22:00:25Z",
   "metadata": {
     "website": "https://www.mestolovosice.cz/post/discgolf-v-lovooo"
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 50.516703,
+        "lng": 14.051507
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 50.51762,
+        "lng": 14.050571
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 50.517465,
+        "lng": 14.051539
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 50.5186,
+        "lng": 14.050553
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 50.518014,
+        "lng": 14.049255
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 50.519151,
+        "lng": 14.049329
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 50.517302,
+        "lng": 14.05021
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 50.516862,
+        "lng": 14.053682
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 50.516186,
+        "lng": 14.053976
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 50.517194,
+        "lng": 14.050956
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 50.517453,
+        "lng": 14.051347
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 50.517927,
+        "lng": 14.051173
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 50.517926,
+        "lng": 14.050185
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 50.518679,
+        "lng": 14.050224
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 50.518542,
+        "lng": 14.048676
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 50.516801,
+        "lng": 14.051111
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 50.516365,
+        "lng": 14.053934
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 50.516689,
+        "lng": 14.053111
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 67
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 58
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 57
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 3,
+      "distanceM": 79
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 101
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 82
     },
     {
       "tee": "7",
       "basket": "7",
-      "par": 3
+      "par": 3,
+      "distanceM": 85
     },
     {
       "tee": "8",
       "basket": "8",
-      "par": 3
+      "par": 3,
+      "distanceM": 58
     },
     {
       "tee": "9",
       "basket": "9",
-      "par": 3
+      "par": 3,
+      "distanceM": 83
     }
   ],
   "layouts": [

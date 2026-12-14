@@ -9,114 +9,225 @@
     "lng": 26.7274
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-26T12:51:19Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-12T20:55:11Z",
   "metadata": {
     "free_to_play": true
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 65.900838,
+        "lng": 26.729911
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 65.901138,
+        "lng": 26.728159
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 65.90168,
+        "lng": 26.728568
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 65.902451,
+        "lng": 26.730199
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 65.902429,
+        "lng": 26.728661
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 65.901216,
+        "lng": 26.727719
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 65.901872,
+        "lng": 26.727408
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 65.901785,
+        "lng": 26.725428
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 65.901823,
+        "lng": 26.722872
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 65.901076,
+        "lng": 26.728797
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 65.901652,
+        "lng": 26.728137
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 65.902278,
+        "lng": 26.729351
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 65.902575,
+        "lng": 26.728979
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 65.902005,
+        "lng": 26.727887
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 65.90181,
+        "lng": 26.726476
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 65.901825,
+        "lng": 26.725975
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 65.90168,
+        "lng": 26.7242
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 65.90128,
+        "lng": 26.724071
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 57
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 57,
+      "line": [
+        [
+          26.728077,
+          65.901395
+        ]
+      ]
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 75,
+      "line": [
+        [
+          26.729298,
+          65.902151
+        ]
+      ]
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 3,
+      "distanceM": 57
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 59
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 87,
+      "line": [
+        [
+          26.727288,
+          65.901757
+        ]
+      ]
     },
     {
       "tee": "7",
       "basket": "7",
-      "par": 3
+      "par": 3,
+      "distanceM": 65
     },
     {
       "tee": "8",
       "basket": "8",
-      "par": 3
+      "par": 3,
+      "distanceM": 57,
+      "line": [
+        [
+          26.724731,
+          65.901816
+        ]
+      ]
     },
     {
       "tee": "9",
       "basket": "9",
-      "par": 3
+      "par": 3,
+      "distanceM": 81,
+      "line": [
+        [
+          26.723563,
+          65.901584
+        ]
+      ]
     }
   ],
   "layouts": [

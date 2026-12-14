@@ -9,115 +9,209 @@
     "lng": 23.697743
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-21T18:30:51Z",
+  "version": 2,
+  "lastChangedAt": "2026-12-08T23:17:44Z",
   "metadata": {
     "toilet": true,
     "website": "https://www.uuskalda.ee/disc-golf-tutvustus"
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 58.986012,
+        "lng": 23.696509
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 58.985552,
+        "lng": 23.69782
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 58.984318,
+        "lng": 23.697165
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 58.983941,
+        "lng": 23.697539
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 58.984642,
+        "lng": 23.698577
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 58.984999,
+        "lng": 23.699833
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 58.985513,
+        "lng": 23.701128
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 58.985504,
+        "lng": 23.699611
+      }
     },
     {
-      "name": "9"
+      "name": "9a",
+      "location": {
+        "lat": 58.986,
+        "lng": 23.699878
+      }
+    },
+    {
+      "name": "9b",
+      "location": {
+        "lat": 58.986074,
+        "lng": 23.699535
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 58.98539,
+        "lng": 23.696681
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 58.984331,
+        "lng": 23.696645
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 58.983838,
+        "lng": 23.6972
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 58.984918,
+        "lng": 23.698174
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 58.985112,
+        "lng": 23.698894
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 58.985422,
+        "lng": 23.701001
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 58.985563,
+        "lng": 23.700187
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 58.98606,
+        "lng": 23.700358
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 58.986329,
+        "lng": 23.698674
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
       "basket": "1",
-      "par": 3
+      "par": 3,
+      "distanceM": 70
     },
     {
       "tee": "2",
       "basket": "2",
-      "par": 3
+      "par": 3,
+      "distanceM": 152
     },
     {
       "tee": "3",
       "basket": "3",
-      "par": 3
+      "par": 3,
+      "distanceM": 53
     },
     {
       "tee": "4",
       "basket": "4",
-      "par": 3
+      "par": 3,
+      "distanceM": 115
     },
     {
       "tee": "5",
       "basket": "5",
-      "par": 3
+      "par": 3,
+      "distanceM": 55
     },
     {
       "tee": "6",
       "basket": "6",
-      "par": 3
+      "par": 3,
+      "distanceM": 82
     },
     {
       "tee": "7",
       "basket": "7",
-      "par": 3
+      "par": 3,
+      "distanceM": 54
     },
     {
       "tee": "8",
       "basket": "8",
-      "par": 3
+      "par": 3,
+      "distanceM": 75
     },
     {
-      "tee": "9",
+      "tee": "9a",
       "basket": "9",
-      "par": 3
+      "par": 3,
+      "distanceM": 78
+    },
+    {
+      "tee": "9b",
+      "basket": "9",
+      "par": 3,
+      "distanceM": 57
     }
   ],
   "layouts": [

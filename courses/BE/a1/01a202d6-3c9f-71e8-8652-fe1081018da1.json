@@ -9,114 +9,364 @@
     "lng": 3.648387
   },
   "status": "active",
-  "version": 1,
-  "lastChangedAt": "2026-11-22T10:38:44Z",
+  "version": 3,
+  "lastChangedAt": "2026-12-12T12:12:02Z",
   "metadata": {
     "website": "https://depidigo.be/parcours"
   },
   "tees": [
     {
-      "name": "1"
+      "name": "1",
+      "location": {
+        "lat": 50.98348,
+        "lng": 3.648533
+      }
     },
     {
-      "name": "2"
+      "name": "2",
+      "location": {
+        "lat": 50.984048,
+        "lng": 3.650232
+      }
     },
     {
-      "name": "3"
+      "name": "3",
+      "location": {
+        "lat": 50.983796,
+        "lng": 3.652474
+      }
     },
     {
-      "name": "4"
+      "name": "4",
+      "location": {
+        "lat": 50.984221,
+        "lng": 3.650519
+      }
     },
     {
-      "name": "5"
+      "name": "5",
+      "location": {
+        "lat": 50.984352,
+        "lng": 3.648856
+      }
     },
     {
-      "name": "6"
+      "name": "6",
+      "location": {
+        "lat": 50.985203,
+        "lng": 3.649258
+      }
     },
     {
-      "name": "7"
+      "name": "7",
+      "location": {
+        "lat": 50.985689,
+        "lng": 3.648252
+      }
     },
     {
-      "name": "8"
+      "name": "8",
+      "location": {
+        "lat": 50.98633,
+        "lng": 3.64854
+      }
     },
     {
-      "name": "9"
+      "name": "9",
+      "location": {
+        "lat": 50.985995,
+        "lng": 3.647357
+      }
     }
   ],
   "baskets": [
     {
-      "name": "1"
+      "name": "8",
+      "location": {
+        "lat": 50.985676,
+        "lng": 3.64769
+      }
     },
     {
-      "name": "2"
+      "name": "F1",
+      "location": {
+        "lat": 50.982841,
+        "lng": 3.648692
+      }
     },
     {
-      "name": "3"
+      "name": "F2",
+      "location": {
+        "lat": 50.983739,
+        "lng": 3.650414
+      }
     },
     {
-      "name": "4"
+      "name": "F3",
+      "location": {
+        "lat": 50.983137,
+        "lng": 3.652743
+      }
     },
     {
-      "name": "5"
+      "name": "F4",
+      "location": {
+        "lat": 50.983976,
+        "lng": 3.650891
+      }
     },
     {
-      "name": "6"
+      "name": "F5",
+      "location": {
+        "lat": 50.984588,
+        "lng": 3.649507
+      }
     },
     {
-      "name": "7"
+      "name": "F6",
+      "location": {
+        "lat": 50.984947,
+        "lng": 3.648738
+      }
     },
     {
-      "name": "8"
+      "name": "F7",
+      "location": {
+        "lat": 50.985336,
+        "lng": 3.648737
+      }
     },
     {
-      "name": "9"
+      "name": "F8",
+      "location": {
+        "lat": 50.985991,
+        "lng": 3.647872
+      }
+    },
+    {
+      "name": "F9",
+      "location": {
+        "lat": 50.986468,
+        "lng": 3.647781
+      }
+    },
+    {
+      "name": "P1",
+      "location": {
+        "lat": 50.982625,
+        "lng": 3.648137
+      }
+    },
+    {
+      "name": "P2",
+      "location": {
+        "lat": 50.983816,
+        "lng": 3.649274
+      }
+    },
+    {
+      "name": "P3",
+      "location": {
+        "lat": 50.982794,
+        "lng": 3.651757
+      }
+    },
+    {
+      "name": "P4",
+      "location": {
+        "lat": 50.983534,
+        "lng": 3.651428
+      }
+    },
+    {
+      "name": "P5",
+      "location": {
+        "lat": 50.984672,
+        "lng": 3.649769
+      }
+    },
+    {
+      "name": "P6",
+      "location": {
+        "lat": 50.984636,
+        "lng": 3.648378
+      }
+    },
+    {
+      "name": "P8",
+      "location": {
+        "lat": 50.985078,
+        "lng": 3.648487
+      }
+    },
+    {
+      "name": "P9",
+      "location": {
+        "lat": 50.986707,
+        "lng": 3.648297
+      }
     }
   ],
   "holes": [
     {
       "tee": "1",
-      "basket": "1",
-      "par": 3
+      "basket": "F1",
+      "par": 3,
+      "distanceM": 72
+    },
+    {
+      "tee": "1",
+      "basket": "P1",
+      "par": 3,
+      "distanceM": 99
     },
     {
       "tee": "2",
-      "basket": "2",
-      "par": 3
+      "basket": "F2",
+      "par": 3,
+      "distanceM": 37
+    },
+    {
+      "tee": "2",
+      "basket": "P2",
+      "par": 3,
+      "distanceM": 72
     },
     {
       "tee": "3",
-      "basket": "3",
-      "par": 3
+      "basket": "F3",
+      "par": 4,
+      "distanceM": 76
+    },
+    {
+      "tee": "3",
+      "basket": "P3",
+      "par": 4,
+      "distanceM": 122
     },
     {
       "tee": "4",
-      "basket": "4",
-      "par": 3
+      "basket": "F4",
+      "par": 3,
+      "distanceM": 38
+    },
+    {
+      "tee": "4",
+      "basket": "P4",
+      "par": 3,
+      "distanceM": 99
     },
     {
       "tee": "5",
-      "basket": "5",
-      "par": 3
+      "basket": "F5",
+      "par": 3,
+      "distanceM": 53,
+      "line": [
+        [
+          3.649173,
+          50.984555
+        ]
+      ]
+    },
+    {
+      "tee": "5",
+      "basket": "P5",
+      "par": 3,
+      "distanceM": 73,
+      "line": [
+        [
+          3.649238,
+          50.984588
+        ]
+      ]
     },
     {
       "tee": "6",
-      "basket": "6",
-      "par": 3
+      "basket": "F6",
+      "par": 3,
+      "distanceM": 46,
+      "line": [
+        [
+          3.649065,
+          50.985045
+        ]
+      ]
+    },
+    {
+      "tee": "6",
+      "basket": "P6",
+      "par": 3,
+      "distanceM": 88,
+      "line": [
+        [
+          3.649001,
+          50.984853
+        ]
+      ]
     },
     {
       "tee": "7",
-      "basket": "7",
-      "par": 3
+      "basket": "F7",
+      "par": 3,
+      "distanceM": 52
+    },
+    {
+      "tee": "7",
+      "basket": "P8",
+      "par": 3,
+      "distanceM": 70
     },
     {
       "tee": "8",
       "basket": "8",
-      "par": 3
+      "par": 3,
+      "distanceM": 94,
+      "line": [
+        [
+          3.648358,
+          50.986033
+        ],
+        [
+          3.648017,
+          50.985885
+        ]
+      ]
+    },
+    {
+      "tee": "8",
+      "basket": "F8",
+      "par": 3,
+      "distanceM": 60,
+      "line": [
+        [
+          3.648312,
+          50.986148
+        ]
+      ]
     },
     {
       "tee": "9",
-      "basket": "9",
-      "par": 3
+      "basket": "F9",
+      "par": 3,
+      "distanceM": 60,
+      "line": [
+        [
+          3.647622,
+          50.986219
+        ]
+      ]
+    },
+    {
+      "tee": "9",
+      "basket": "P9",
+      "par": 3,
+      "distanceM": 103,
+      "line": [
+        [
+          3.647857,
+          50.986258
+        ]
+      ]
     }
   ],
   "layouts": [
@@ -124,15 +374,15 @@
       "name": "Main",
       "primary": true,
       "holes": [
-        1,
         2,
-        3,
         4,
-        5,
         6,
-        7,
         8,
-        9
+        10,
+        12,
+        14,
+        15,
+        18
       ]
     }
   ],
